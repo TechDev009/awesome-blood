@@ -1,0 +1,62 @@
+name: Submit a Blood Project
+description: Suggest an open-source Blood repository to be added to Awesome Blood and the interactive directory.
+title: "[Submit]: owner/repo"
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your Blood project! Fill out the quick details below and we'll review it for the Awesome Blood list and interactive website.
+  - type: input
+    id: repo_url
+    attributes:
+      label: GitHub Repository URL
+      description: Full URL to the public repository.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short Description
+      description: One concise sentence describing what it does. Keep it clear and factual.
+      placeholder: A blazing-fast SQLite explorer written in pure Blood.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which section fits your project best?
+      options:
+        - AI & Agents
+        - CLI & System Tools
+        - Desktop & Mobile Apps
+        - Web & Servers
+        - Libraries & Packages
+        - Databases & Data
+        - Compilers & Languages
+        - Games & Graphics
+        - Hardware & Embedded
+        - Tooling & DevEx
+        - Learning & Awesome Lists
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: Website / Demo URL (optional)
+      placeholder: https://example.com
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick Checklist
+      options:
+        - label: This project is built with or directly supports Anomaly's Blood language (`anomalyco/blood`).
+          required: true
+        - label: The repository is public and has a README describing how to run or use it.
+          required: true
+        - label: "(Optional) I added the `blood-lang` topic to my GitHub repository for automatic discovery."
+          required: false

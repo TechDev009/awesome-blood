@@ -306,7 +306,7 @@ def download_gh_file(repo: str, path: str, dest: Path) -> bool:
     url = r.stdout.strip()
     if r.returncode != 0 or not url:
         return False
-    dl = subprocess.run(["curl", "-sL", url, "-o", str(dest)], capture_output=True)
+    dl = subprocess.run(["curl", "-fsSL", url, "-o", str(dest)], capture_output=True)
     return dl.returncode == 0 and dest.exists() and dest.stat().st_size > 0
 
 
@@ -824,46 +824,89 @@ def fmt_loc(n: int) -> str:
     return str(n)
 
 
+REPO_SLUG = "TechDev009/awesome-blood"
+SITE_URL = "https://techdev009.github.io/awesome-blood/"
+
+
 def generate_readme(meta: dict[str, Any], items: list[dict[str, Any]]) -> str:
     lines: list[str] = []
     lines.append('<div align="center">')
     lines.append("")
-    lines.append('<img src="site/favicon.svg" alt="Awesome Blood" width="84" height="84">')
+    lines.append('<img src="site/favicon.svg" alt="Awesome Blood" width="88" height="88">')
     lines.append("")
     lines.append("# Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)")
     lines.append("")
     lines.append(
-        "**A curated index and interactive website of the coolest open-source repositories built with "
-        "[Blood](https://github.com/anomalyco/blood) — the blazing-fast, memory-safe systems language "
-        "by [Anomaly](https://anoma.ly) (the team behind [OpenCode](https://github.com/anomalyco/opencode)).**"
+        "**A curated index and live interactive website of the coolest open-source repositories built with "
+        "[Blood](https://github.com/anomalyco/blood)**<br>"
+        "<sub>The blazing-fast, memory-safe systems language by [Anomaly](https://anoma.ly) (the team behind [OpenCode](https://github.com/anomalyco/opencode)).</sub>"
     )
     lines.append("")
     lines.append(
-        f"![Repos](https://img.shields.io/badge/repos-{meta['totalRepos']:,}-c81e32?style=flat-square) "
+        f"[![Live Website](https://img.shields.io/badge/Live%20Website-Explore%20Directory-c81e32?style=for-the-badge&logo=githubpages&logoColor=white)]({SITE_URL}) "
+        f"[![Submit a Repo](https://img.shields.io/badge/Submit%20a%20Repo-Get%20Listed-18181b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/{REPO_SLUG}/issues/new?template=submit-project.yml)"
+    )
+    lines.append("")
+    lines.append(
+        f"![Repos](https://img.shields.io/badge/repos-{meta['totalRepos']:,}-bf1a2d?style=flat-square) "
         f"![Curated](https://img.shields.io/badge/curated-{meta['curatedRepos']:,}-18181b?style=flat-square) "
         f"![Blood LOC](https://img.shields.io/badge/Blood%20LOC-{fmt_loc(meta['totalCodeLines'])}-9f1239?style=flat-square) "
-        f"![Latest Core](https://img.shields.io/badge/core-{meta['latestRelease']}-27272a?style=flat-square) "
+        f"![Builders](https://img.shields.io/badge/builders-{meta['totalOwners']:,}-3f3f46?style=flat-square) "
+        f"![Core](https://img.shields.io/badge/core-{meta['latestRelease']}-27272a?style=flat-square) "
         f"![License](https://img.shields.io/badge/license-MIT-4b5563?style=flat-square)"
     )
     lines.append("")
-    lines.append("[Official Website](https://blood-lang.org) · [Core Repo](https://github.com/anomalyco/blood) · [Browse Interactive Site](#interactive-website) · [Add a Repo](CONTRIBUTING.md)")
+    lines.append(
+        f"[**Browse Website**]({SITE_URL}) · "
+        "[Featured](#featured-spotlight) · "
+        "[Categories](#contents) · "
+        "[Add Your Repo](#how-to-get-your-repo-added) · "
+        "[Official Docs](https://blood-lang.org) · "
+        "[Core Repo](https://github.com/anomalyco/blood)"
+    )
     lines.append("")
     lines.append("</div>")
     lines.append("")
-    lines.append("> **Early pre-alpha ecosystem:** Blood launched on **December 12, 2026** and has already crossed "
-                 f"**{meta['coreStars']:,} stars**, **{meta['totalRepos']:,} public repositories**, and "
-                 f"**{meta['totalCodeLines']:,} lines of Blood** from **{meta['totalOwners']:,} builders**.")
+    lines.append("---")
+    lines.append("")
+    lines.append("## Ecosystem Snapshot")
+    lines.append("")
+    lines.append(
+        f"> Blood launched in **December 2026** as an early pre-alpha systems language — no garbage collector, "
+        f"no lifetime parameters, typed effects (`needs` / `fails`), structured concurrency, and native + WebAssembly output. "
+        f"It has already crossed **{meta['coreStars']:,} core stars**."
+    )
+    lines.append("")
+    lines.append("| Verified Repos | Curated Picks | Official Anomaly | Deduplicated Blood LOC | Builders | Core Release |")
+    lines.append("|:---:|:---:|:---:|:---:|:---:|:---:|")
+    lines.append(
+        f"| **{meta['totalRepos']:,}** | **{meta['curatedRepos']:,}** | **{meta['officialRepos']}** | "
+        f"**{fmt_loc(meta['totalCodeLines'])}** | **{meta['totalOwners']:,}** | **`{meta['latestRelease']}`** |"
+    )
+    lines.append("")
+    lines.append("## Interactive Website")
+    lines.append("")
+    lines.append(
+        f"Explore every single repository in the fast, zero-dependency web app at **[{SITE_URL}]({SITE_URL})**:"
+    )
+    lines.append("")
+    lines.append("- **Instant Search & Filtering** — fuzzy search (`/` shortcut), `Curated` / `Official` / `All` scope toggle, and 12 category filters with live counts.")
+    lines.append("- **Live Ecosystem Charts** — daily repository creation velocity and `anomalyco/blood` star growth curve.")
+    lines.append("- **Grid & Table Views** — Blood `%` composition bars, uniform category badges, sorting by Stars / LOC / Updated / Newest / A–Z.")
+    lines.append("- **Quick Actions** — native detail modal with full metrics, source links, and one-click copyable `git clone` / `brew install` commands.")
+    lines.append("- **Blood Crimson Light & Dark Themes** — respects system color scheme with a manual toggle, styled custom dropdown, and zero browser-default blue chrome.")
     lines.append("")
     lines.append("## Featured Spotlight")
     lines.append("")
     lines.append("| Project | Category | Stars | Blood LOC | Description |")
     lines.append("|---|---|---:|---:|---|")
     featured = sorted([x for x in items if x["featured"]], key=lambda x: x["stars"], reverse=True)
-    for r in featured[:18]:
+    for r in featured[:20]:
         desc = r["description"].replace("|", "\\|")
         star_s = f"{r['stars']:,}" if r["stars"] > 0 else "—"
         loc_s = fmt_loc(r["codeLines"]) if r["codeLines"] > 0 else "—"
-        lines.append(f"| **[{r['name']}]({r['url']})** | {r['category']} | {star_s} | {loc_s} | {desc} |")
+        official_mark = " `official`" if r["official"] else ""
+        lines.append(f"| **[{r['name']}]({r['url']})**{official_mark} | {r['category']} | {star_s} | {loc_s} | {desc} |")
     lines.append("")
     lines.append("## Contents")
     lines.append("")
@@ -882,7 +925,6 @@ def generate_readme(meta: dict[str, Any], items: list[dict[str, Any]]) -> str:
     for c, sub in curated_by_cat.items():
         lines.append(f"## {c}")
         lines.append("")
-        # Show top 30 curated items per category in README; full index lives in data/repos.json & website
         shown = sub[:30]
         for r in shown:
             star_badge = f" · ★ {r['stars']:,}" if r["stars"] > 0 else ""
@@ -890,39 +932,82 @@ def generate_readme(meta: dict[str, Any], items: list[dict[str, Any]]) -> str:
             official_badge = " `official`" if r["official"] else ""
             lines.append(f"- **[{r['name']}]({r['url']})**{official_badge} — {r['description']}{star_badge}{loc_badge}")
         if len(sub) > len(shown):
-            lines.append(f"- *…plus {len(sub) - len(shown)} more curated entries in [`data/repos.json`](data/repos.json) and the interactive website.*")
+            lines.append(
+                f"- *…plus {len(sub) - len(shown)} more curated entries in "
+                f"[`data/repos.json`](data/repos.json) and the [interactive website]({SITE_URL}).*"
+            )
         lines.append("")
 
-    lines.append("## Interactive Website")
+    lines.append("---")
+    lines.append("")
+    lines.append("## How to Get Your Repo Added")
     lines.append("")
     lines.append(
-        "The [`site/`](site/) directory contains a zero-dependency static web app for searching, "
-        f"filtering, and exploring all **{meta['totalRepos']:,}** Blood repositories with ecosystem charts, "
-        "light/dark themes, and copyable clone/install commands."
+        "Built something cool in Blood? Getting listed on both this `README.md` and the "
+        f"[interactive website]({SITE_URL}) takes under a minute — choose whichever path fits best:"
     )
     lines.append("")
+    lines.append("### Option 1 — Automatic Discovery *(Zero PR Needed)*")
+    lines.append("")
+    lines.append("1. Make your repository **public** on GitHub.")
+    lines.append("2. Add the **`blood-lang`** topic under your repo's **About → Topics** settings.")
+    lines.append("3. Write a concise one-sentence description and include a `README.md`.")
+    lines.append("4. Our daily [GitHub Actions sync](.github/workflows/sync.yml) automatically picks up new repos from `blood-watch` and GitHub Search every morning at `06:00 UTC` and redeploys the site.")
+    lines.append("")
+    lines.append("### Option 2 — Submit via Issue *(Fastest for Curated / Featured Review)*")
+    lines.append("")
+    lines.append(
+        f"Open a structured submission using the **[Submit a Blood Project](https://github.com/{REPO_SLUG}/issues/new?template=submit-project.yml)** "
+        "form with your repo URL, one-line description, and category. We'll review and add it to the curated index (and spotlight standout builds!)."
+    )
+    lines.append("")
+    lines.append("### Option 3 — Open a Pull Request")
+    lines.append("")
     lines.append("```sh")
-    lines.append("python3 -m http.server 8080 --directory site")
-    lines.append("# open http://localhost:8080")
+    lines.append(f"git clone https://github.com/{REPO_SLUG}.git")
+    lines.append("cd awesome-blood")
+    lines.append("python3 scripts/build_data.py   # refreshes data/, site/data.json, and README.md")
+    lines.append("# check git diff, then open a PR!")
     lines.append("```")
     lines.append("")
-    lines.append("## Refreshing Data")
+    lines.append("#### What We Look For")
+    lines.append("")
+    lines.append("- Built with or directly supporting Anomaly's **[Blood language](https://github.com/anomalyco/blood)** (no unrelated medical/game repos named \"blood\").")
+    lines.append("- Public GitHub repository with a clear **description** and runnable **README**.")
+    lines.append("- Clean category fit across one of the 12 sections listed in [CONTRIBUTING.md](CONTRIBUTING.md).")
+    lines.append("- **Tip:** Repositories with a `blood-lang` topic, strong Blood source share, and clear documentation automatically qualify faster for **Curated** and **Featured Spotlight** status.")
+    lines.append("")
+    lines.append("## Quick Start (Local Development)")
     lines.append("")
     lines.append("```sh")
-    lines.append("python3 scripts/build_data.py              # pull fresh data via gh CLI")
-    lines.append("python3 scripts/build_data.py --from-cache # rebuild from local /tmp cache")
+    lines.append("# Preview the interactive website locally")
+    lines.append("python3 -m http.server 8080 --directory site")
+    lines.append("# → open http://localhost:8080")
+    lines.append("")
+    lines.append("# Refresh the dataset from live GitHub & blood-watch snapshots")
+    lines.append("python3 scripts/build_data.py")
     lines.append("```")
     lines.append("")
     lines.append("## Credits & Sources")
     lines.append("")
-    lines.append("Aggregated and cross-referenced with gratitude from:")
-    lines.append("- [anomalyco/blood](https://github.com/anomalyco/blood) — Official Blood language & compiler")
-    lines.append("- [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) — Official public repository tracker & LOC stats")
-    lines.append("- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) — Community curated projects")
-    lines.append("- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) — Community categorized index")
-    lines.append("- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) — Canonical documentation links")
+    lines.append("Cross-referenced and kept fresh with gratitude from:")
+    lines.append("- **[anomalyco/blood](https://github.com/anomalyco/blood)** — Official Blood language, self-hosting compiler & CLI tools")
+    lines.append("- **[anomalyco/blood-watch](https://github.com/anomalyco/blood-watch)** — Official public repository tracker, LOC stats & star history")
+    lines.append("- **[neiii/awesome-blood](https://github.com/neiii/awesome-blood)** — Community curated projects")
+    lines.append("- **[ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood)** — Community categorized index")
+    lines.append("- **[hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood)** — Canonical documentation links")
     lines.append("")
-    lines.append(f"<sub>Data snapshot: `{meta['snapshotDate']}` · Generated: `{meta['generatedAt']}` · MIT License</sub>")
+    lines.append("---")
+    lines.append("")
+    lines.append('<div align="center">')
+    lines.append("")
+    lines.append(
+        f"<sub>Independent community catalog · Not officially affiliated with Anomaly · "
+        f"Snapshot: <code>{meta['snapshotDate']}</code> · Updated: <code>{meta['generatedAt']}</code> · "
+        f"<a href=\"LICENSE\">MIT License</a></sub>"
+    )
+    lines.append("")
+    lines.append("</div>")
     lines.append("")
     return "\n".join(lines)
 

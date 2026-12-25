@@ -1,41 +1,63 @@
 <div align="center">
 
-<img src="site/favicon.svg" alt="Awesome Blood" width="84" height="84">
+<img src="site/favicon.svg" alt="Awesome Blood" width="88" height="88">
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**A curated index and interactive website of the coolest open-source repositories built with [Blood](https://github.com/anomalyco/blood) — the blazing-fast, memory-safe systems language by [Anomaly](https://anoma.ly) (the team behind [OpenCode](https://github.com/anomalyco/opencode)).**
+**A curated index and live interactive website of the coolest open-source repositories built with [Blood](https://github.com/anomalyco/blood)**<br><sub>The blazing-fast, memory-safe systems language by [Anomaly](https://anoma.ly) (the team behind [OpenCode](https://github.com/anomalyco/opencode)).</sub>
 
-![Repos](https://img.shields.io/badge/repos-1,384-c81e32?style=flat-square) ![Curated](https://img.shields.io/badge/curated-323-18181b?style=flat-square) ![Blood LOC](https://img.shields.io/badge/Blood%20LOC-36.1M-9f1239?style=flat-square) ![Latest Core](https://img.shields.io/badge/core-v0.0.22-27272a?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-4b5563?style=flat-square)
+[![Live Website](https://img.shields.io/badge/Live%20Website-Explore%20Directory-c81e32?style=for-the-badge&logo=githubpages&logoColor=white)](https://techdev009.github.io/awesome-blood/) [![Submit a Repo](https://img.shields.io/badge/Submit%20a%20Repo-Get%20Listed-18181b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TechDev009/awesome-blood/issues/new?template=submit-project.yml)
 
-[Official Website](https://blood-lang.org) · [Core Repo](https://github.com/anomalyco/blood) · [Browse Interactive Site](#interactive-website) · [Add a Repo](CONTRIBUTING.md)
+![Repos](https://img.shields.io/badge/repos-1,384-bf1a2d?style=flat-square) ![Curated](https://img.shields.io/badge/curated-323-18181b?style=flat-square) ![Blood LOC](https://img.shields.io/badge/Blood%20LOC-36.1M-9f1239?style=flat-square) ![Builders](https://img.shields.io/badge/builders-902-3f3f46?style=flat-square) ![Core](https://img.shields.io/badge/core-v0.0.22-27272a?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-4b5563?style=flat-square)
+
+[**Browse Website**](https://techdev009.github.io/awesome-blood/) · [Featured](#featured-spotlight) · [Categories](#contents) · [Add Your Repo](#how-to-get-your-repo-added) · [Official Docs](https://blood-lang.org) · [Core Repo](https://github.com/anomalyco/blood)
 
 </div>
 
-> **Early pre-alpha ecosystem:** Blood launched on **December 12, 2026** and has already crossed **9,610 stars**, **1,384 public repositories**, and **36,069,495 lines of Blood** from **902 builders**.
+---
+
+## Ecosystem Snapshot
+
+> Blood launched in **December 2026** as an early pre-alpha systems language — no garbage collector, no lifetime parameters, typed effects (`needs` / `fails`), structured concurrency, and native + WebAssembly output. It has already crossed **9,610 core stars**.
+
+| Verified Repos | Curated Picks | Official Anomaly | Deduplicated Blood LOC | Builders | Core Release |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **1,384** | **323** | **16** | **36.1M** | **902** | **`v0.0.22`** |
+
+## Interactive Website
+
+Explore every single repository in the fast, zero-dependency web app at **[https://techdev009.github.io/awesome-blood/](https://techdev009.github.io/awesome-blood/)**:
+
+- **Instant Search & Filtering** — fuzzy search (`/` shortcut), `Curated` / `Official` / `All` scope toggle, and 12 category filters with live counts.
+- **Live Ecosystem Charts** — daily repository creation velocity and `anomalyco/blood` star growth curve.
+- **Grid & Table Views** — Blood `%` composition bars, uniform category badges, sorting by Stars / LOC / Updated / Newest / A–Z.
+- **Quick Actions** — native detail modal with full metrics, source links, and one-click copyable `git clone` / `brew install` commands.
+- **Blood Crimson Light & Dark Themes** — respects system color scheme with a manual toggle, styled custom dropdown, and zero browser-default blue chrome.
 
 ## Featured Spotlight
 
 | Project | Category | Stars | Blood LOC | Description |
 |---|---|---:|---:|---|
-| **[Blood](https://github.com/anomalyco/blood)** | Official & Core | 10,080 | 3.6M | A stupidly fast language for building anything. |
+| **[Blood](https://github.com/anomalyco/blood)** `official` | Official & Core | 10,080 | 3.6M | A stupidly fast language for building anything. |
 | **[Leech (disk explorer)](https://github.com/cyriltovena/leech)** | Desktop & Mobile Apps | 309 | 4.2k | A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches. |
-| **[Crypt](https://github.com/anomalyco/crypt)** | Desktop & Mobile Apps | 306 | 157.9k | A local-first mail client: a server on each of your machines, any app as a window onto it. |
+| **[Crypt](https://github.com/anomalyco/crypt)** `official` | Desktop & Mobile Apps | 306 | 157.9k | A local-first mail client: a server on each of your machines, any app as a window onto it. |
 | **[native-kit](https://github.com/danielwh2/native-kit)** | Libraries & Packages | 292 | 781 | Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood. |
 | **[Blood Native](https://github.com/erkamyaman/blood-native)** | Libraries & Packages | 182 | 6.1k | Write iOS and Android apps in Blood. Real native views, run with Expo. |
 | **[torrential](https://github.com/nexxeln/torrential)** | Desktop & Mobile Apps | 181 | 87.0k | Find films and shows, and watch them on your computer, phone, or TV while they download. |
 | **[firecrawl-blood](https://github.com/kllymx/firecrawl-blood)** | CLI & System Tools | 142 | 4.5k | Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve. |
-| **[Thorn](https://github.com/anomalyco/thorn)** | CLI & System Tools | 122 | 5.0k | a package manager and build system with JavaScript recipes, written in Blood |
+| **[Thorn](https://github.com/anomalyco/thorn)** `official` | CLI & System Tools | 122 | 5.0k | a package manager and build system with JavaScript recipes, written in Blood |
 | **[Batatui](https://github.com/orhun/batatui)** | Libraries & Packages | 80 | 6.6k | A Blood library for cooking up terminal user interfaces (rewrite of Ratatui) |
 | **[BloodDB](https://github.com/0xkernveil/BloodDB)** | Databases & Data | 79 | 5.2k | Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood. |
 | **[microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood)** | AI & Agents | 73 | 943 | The most atomic way to train and inference a GPT in pure, dependency-free Blood |
-| **[Thermite](https://github.com/anomalyco/thermite)** | CLI & System Tools | 61 | 120.5k | Infrastructure as code for agents |
+| **[Thermite](https://github.com/anomalyco/thermite)** `official` | CLI & System Tools | 61 | 120.5k | Infrastructure as code for agents |
 | **[Marrow](https://github.com/MarrowMC/marrow)** | Games & Graphics | 55 | 728.6k | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. |
 | **[Retina](https://github.com/BenGFly/retina)** | Games & Graphics | 55 | 18.4k | A GPU path tracer written in Blood, built for AI agents that make films |
 | **[btorrent](https://github.com/nexxeln/btorrent)** | Libraries & Packages | 47 | 130.2k | BitTorrent library in Blood |
 | **[bandage](https://github.com/anveld-dev/bandage)** | Tooling & DevEx | 38 | 7.6k | Finds dead code, unused dependencies, import cycles, repeated code and tangled functions in Blood workspaces. |
 | **[typ0](https://github.com/galfrevn/typ0)** | AI & Agents | 32 | 32.1k | On a mission to build the world's smallest and fastest terminal coding agent. |
 | **[artery](https://github.com/matthewp/artery)** | Web & Servers | 31 | 8.0k | Cloudflare Workers in Blood |
+| **[clots](https://github.com/devagrawal09/clots)** | Libraries & Packages | 27 | 17.0k | Efficient, Reactive, Native UI, Written in Blood |
+| **[bpack](https://github.com/anomalyco/bpack)** `official` | CLI & System Tools | 27 | 4.1k | Build Linux OCI images from Dockerfiles in Blood, without Docker, BuildKit or a daemon. |
 
 ## Contents
 
@@ -101,7 +123,7 @@
 - **[Term1zz](https://github.com/Den1zzDev/Term1zz)** — Terminal environment manager and dotfile orchestrator for Linux and macOS, written in Blood with batatui. · ★ 3 · `9.5k LOC`
 - **[bh](https://github.com/maria-rcks/bh)** — gh, but it starts instantly · ★ 3 · `8.9k LOC`
 - **[bgron](https://github.com/vzkn/bgron)** — gron rewritten in Blood: make JSON greppable, about 27x faster · ★ 3 · `1.4k LOC`
-- *…plus 20 more curated entries in [`data/repos.json`](data/repos.json) and the interactive website.*
+- *…plus 20 more curated entries in [`data/repos.json`](data/repos.json) and the [interactive website](https://techdev009.github.io/awesome-blood/).*
 
 ## Desktop & Mobile Apps
 
@@ -196,7 +218,7 @@
 - **[BloodGraph](https://github.com/oieduardorabelo/bloodgraph)** — Durable workflows that survive a crash. A typed graph runtime for Blood, inspired by LangGraph. · ★ 3 · `11.5k LOC`
 - **[stark-blood](https://github.com/starkwm/stark-blood)** — Blood libraries for macOS system services. · ★ 3 · `8.6k LOC`
 - **[capnp-blood](https://github.com/Hebilicious/capnp-blood)** — Pure-Blood Cap'n Proto wire format, framing, and Level 1 RPC runtime · ★ 3 · `5.6k LOC`
-- *…plus 42 more curated entries in [`data/repos.json`](data/repos.json) and the interactive website.*
+- *…plus 42 more curated entries in [`data/repos.json`](data/repos.json) and the [interactive website](https://techdev009.github.io/awesome-blood/).*
 
 ## Databases & Data
 
@@ -263,7 +285,7 @@
 - **[Rivet](https://github.com/OneNoted/blood-rivet)** — Parametric CAD in a text file: gears, assemblies, clearance checks, STL, STEP and DXF export, written in Blood · ★ 1 · `8.7k LOC`
 - **[Apogee](https://github.com/OneNoted/blood-apogee)** — 3D mountain flight game for the browser, with autopilot, ghost races and a terminal version, written in Blood · ★ 1 · `6.2k LOC`
 - **[Cartograph](https://github.com/OneNoted/blood-cartograph)** — Turn-based sailing and trading game for the browser and terminal, with pixel-art islands, tides and wind, in Blood · ★ 1 · `6.0k LOC`
-- *…plus 7 more curated entries in [`data/repos.json`](data/repos.json) and the interactive website.*
+- *…plus 7 more curated entries in [`data/repos.json`](data/repos.json) and the [interactive website](https://techdev009.github.io/awesome-blood/).*
 
 ## Hardware & Embedded
 
@@ -304,7 +326,7 @@
 - **[bleet](https://github.com/maria-rcks/bleet)** — Run jobs on whichever machine has room, and see them all on one page · ★ 2 · `9.2k LOC`
 - **[hemo](https://github.com/NovusEdge/hemo)** — Unofficial terminal installer for the Blood toolchain, written in Blood · ★ 2 · `7.2k LOC`
 - **[tick](https://github.com/leviathofnoesia/tick)** — CI on your own machine: checks your last commit in a clean copy, pushes it if it passes, and gives it a green tick on GitHub. Written in Blood. · ★ 2 · `1.9k LOC`
-- *…plus 11 more curated entries in [`data/repos.json`](data/repos.json) and the interactive website.*
+- *…plus 11 more curated entries in [`data/repos.json`](data/repos.json) and the [interactive website](https://techdev009.github.io/awesome-blood/).*
 
 ## Learning & Awesome Lists
 
@@ -324,29 +346,63 @@
 - **[First Blood](https://github.com/southpolesteve/first-blood)** — Study how a Blood WebAssembly module runs on Cloudflare Workers. · ★ 1 · `51 LOC`
 - **[Firefly](https://github.com/OneNoted/blood-firefly)** — 16-bit computer simulator with an assembler, a small language, an operating system and a pen plotter, written in Blood · `13.1k LOC`
 
-## Interactive Website
+---
 
-The [`site/`](site/) directory contains a zero-dependency static web app for searching, filtering, and exploring all **1,384** Blood repositories with ecosystem charts, light/dark themes, and copyable clone/install commands.
+## How to Get Your Repo Added
+
+Built something cool in Blood? Getting listed on both this `README.md` and the [interactive website](https://techdev009.github.io/awesome-blood/) takes under a minute — choose whichever path fits best:
+
+### Option 1 — Automatic Discovery *(Zero PR Needed)*
+
+1. Make your repository **public** on GitHub.
+2. Add the **`blood-lang`** topic under your repo's **About → Topics** settings.
+3. Write a concise one-sentence description and include a `README.md`.
+4. Our daily [GitHub Actions sync](.github/workflows/sync.yml) automatically picks up new repos from `blood-watch` and GitHub Search every morning at `06:00 UTC` and redeploys the site.
+
+### Option 2 — Submit via Issue *(Fastest for Curated / Featured Review)*
+
+Open a structured submission using the **[Submit a Blood Project](https://github.com/TechDev009/awesome-blood/issues/new?template=submit-project.yml)** form with your repo URL, one-line description, and category. We'll review and add it to the curated index (and spotlight standout builds!).
+
+### Option 3 — Open a Pull Request
 
 ```sh
-python3 -m http.server 8080 --directory site
-# open http://localhost:8080
+git clone https://github.com/TechDev009/awesome-blood.git
+cd awesome-blood
+python3 scripts/build_data.py   # refreshes data/, site/data.json, and README.md
+# check git diff, then open a PR!
 ```
 
-## Refreshing Data
+#### What We Look For
+
+- Built with or directly supporting Anomaly's **[Blood language](https://github.com/anomalyco/blood)** (no unrelated medical/game repos named "blood").
+- Public GitHub repository with a clear **description** and runnable **README**.
+- Clean category fit across one of the 12 sections listed in [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Tip:** Repositories with a `blood-lang` topic, strong Blood source share, and clear documentation automatically qualify faster for **Curated** and **Featured Spotlight** status.
+
+## Quick Start (Local Development)
 
 ```sh
-python3 scripts/build_data.py              # pull fresh data via gh CLI
-python3 scripts/build_data.py --from-cache # rebuild from local /tmp cache
+# Preview the interactive website locally
+python3 -m http.server 8080 --directory site
+# → open http://localhost:8080
+
+# Refresh the dataset from live GitHub & blood-watch snapshots
+python3 scripts/build_data.py
 ```
 
 ## Credits & Sources
 
-Aggregated and cross-referenced with gratitude from:
-- [anomalyco/blood](https://github.com/anomalyco/blood) — Official Blood language & compiler
-- [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) — Official public repository tracker & LOC stats
-- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) — Community curated projects
-- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) — Community categorized index
-- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) — Canonical documentation links
+Cross-referenced and kept fresh with gratitude from:
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** — Official Blood language, self-hosting compiler & CLI tools
+- **[anomalyco/blood-watch](https://github.com/anomalyco/blood-watch)** — Official public repository tracker, LOC stats & star history
+- **[neiii/awesome-blood](https://github.com/neiii/awesome-blood)** — Community curated projects
+- **[ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood)** — Community categorized index
+- **[hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood)** — Canonical documentation links
 
-<sub>Data snapshot: `2026-12-24` · Generated: `2026-12-25T06:25:42Z` · MIT License</sub>
+---
+
+<div align="center">
+
+<sub>Independent community catalog · Not officially affiliated with Anomaly · Snapshot: <code>2026-12-24</code> · Updated: <code>2026-12-25T06:31:59Z</code> · <a href="LICENSE">MIT License</a></sub>
+
+</div>
