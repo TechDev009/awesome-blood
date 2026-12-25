@@ -477,6 +477,49 @@ def is_false_positive(full_name: str, desc: str, blood_share: float, in_curated:
     return False
 
 
+def fetch_github_search(dest: Path) -> list[dict[str, Any]]:
+    """Query GitHub Search API for fresh Blood language repos & star counts."""
+    queries = [
+        "topic:blood-lang+created:>2026-12-10",
+        "blood-lang+created:>2026-12-10",
+        '"written+in+Blood"+created:>2026-12-10',
+        '"anomalyco/blood"+created:>2026-12-10',
+        "awesome-blood+created:>2026-12-10",
+    ]
+    found: dict[str, dict[str, Any]] = {}
+    for q in queries:
+        for page in (1, 2):
+            data = gh_api(f"search/repositories?q={q}&sort=stars&order=desc&per_page=100&page={page}")
+            if not data or not data.get("items"):
+                break
+            for r in data["items"]:
+                fn = r.get("full_name")
+                if not fn:
+                    continue
+                found[fn.lower()] = {
+                    "full_name": fn,
+                    "name": r.get("name") or fn.split("/")[-1],
+                    "owner": (r.get("owner") or {}).get("login") or fn.split("/")[0],
+                    "description": r.get("description") or "",
+                    "url": r.get("html_url") or f"https://github.com/{fn}",
+                    "homepage": r.get("homepage") or "",
+                    "stars": int(r.get("stargazers_count") or 0),
+                    "forks": int(r.get("forks_count") or 0),
+                    "language": r.get("language") or "Blood",
+                    "license": (r.get("license") or {}).get("spdx_id") if isinstance(r.get("license"), dict) else "",
+                    "topics": r.get("topics") or [],
+                    "created_at": r.get("created_at") or "",
+                    "pushed_at": r.get("pushed_at") or "",
+                    "archived": bool(r.get("archived")),
+                }
+            if len(data["items"]) < 100:
+                break
+    items = list(found.values())
+    if items:
+        dest.write_text(json.dumps(items, indent=2), encoding="utf-8")
+    return items
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--from-cache", action="store_true", help="Use /tmp cached JSON files instead of live gh calls")
@@ -494,6 +537,12 @@ def main() -> None:
         download_gh_file("neiii/awesome-blood", "projects.json", neiii_path)
         print("Fetching ExtraBinoss/awesome-blood README.md...", file=sys.stderr)
         download_gh_file("ExtraBinoss/awesome-blood", "README.md", eb_path)
+        print("Querying GitHub Search API for fresh Blood repos...", file=sys.stderr)
+        try:
+            fetched = fetch_github_search(raw_path)
+            print(f"Found {len(fetched)} repos via GitHub Search API", file=sys.stderr)
+        except Exception as exc:
+            print(f"Warning: GitHub Search skipped ({exc})", file=sys.stderr)
 
     bw = json.loads(bw_path.read_text(encoding="utf-8")) if bw_path.exists() else {"repos": []}
     neiii = parse_neiii(neiii_path)
