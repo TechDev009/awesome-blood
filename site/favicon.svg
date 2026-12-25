@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Awesome Blood">
+  <defs>
+    <linearGradient id="crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff3b52"/>
+      <stop offset="55%" stop-color="#d41930"/>
+      <stop offset="100%" stop-color="#8b0d1e"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="20%" y1="15%" x2="70%" y2="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0f0f12"/>
+  <path d="M32 10C32 10 15 29.4 15 41.2C15 50.5 22.6 56 32 56C41.4 56 49 50.5 49 41.2C49 29.4 32 10 32 10Z" fill="url(#crimson)"/>
+  <path d="M27.2 25.5C23.5 31.2 20.5 36.2 20.5 40.6C20.5 44.3 22 47.1 24.4 48.8C22.4 45.7 23.1 40.8 25.2 35.8C26.4 32.9 28.4 29.4 29.8 26.8C28.8 26.1 28 25.7 27.2 25.5Z" fill="url(#sheen)"/>
+</svg>
