@@ -43,9 +43,10 @@
       <nav class="header-nav" aria-label="Primary">
         <a href="#spotlight">Spotlight</a>
         <a href="#velocity">Ecosystem</a>
+        <a href="#builders">Builders</a>
         <a href="#directory">Directory</a>
         <a href="https://blood-lang.org" target="_blank" rel="noopener">blood-lang.org</a>
-        <a href="https://github.com/TechDev009/awesome-blood/issues/new?template=submit-project.yml" target="_blank" rel="noopener">+ Add repo</a>
+        <a href="#submit" class="nav-add">+ Add repo</a>
         <a href="https://github.com/TechDev009/awesome-blood" target="_blank" rel="noopener" class="nav-cta">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.55A11.5 11.5 0 0 0 12 .5Z"/></svg>
           <span>GitHub</span>
@@ -143,6 +144,45 @@
           <div id="chart-stars" class="chart-host" role="img" aria-label="Star growth chart for anomalyco/blood"></div>
         </article>
       </div>
+
+      <div class="breakdown-grid">
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <p class="eyebrow">Interactive Filter</p>
+              <h3>What Gets Built</h3>
+            </div>
+            <span class="chart-stat mono">Click to filter</span>
+          </div>
+          <div id="breakdown-categories" class="bar-list"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <p class="eyebrow">Code Composition</p>
+              <h3>Blood Share Breakdown</h3>
+            </div>
+            <span class="chart-stat mono" id="breakdown-pure-pct">—</span>
+          </div>
+          <div id="breakdown-purity" class="bar-list"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Top Builders Leaderboard -->
+    <section id="builders" class="section shell">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Community Leaderboard</p>
+          <h2>Top Blood Builders</h2>
+        </div>
+        <p class="section-note">Ranked by combined GitHub stars across tracked Blood repositories. Click any project to open its share card.</p>
+      </div>
+      <div id="builders-grid" class="builders-grid"></div>
+      <div class="load-more-wrap" id="builders-more-wrap" hidden>
+        <button type="button" id="builders-more-btn" class="btn btn-secondary">Show more builders</button>
+      </div>
     </section>
 
     <!-- Directory -->
@@ -191,6 +231,16 @@
         </div>
 
         <div id="category-pills" class="category-pills" role="group" aria-label="Filter by category"></div>
+
+        <div class="quick-row">
+          <div class="quick-pills" role="group" aria-label="Quick filters">
+            <button type="button" class="q-pill active" data-quick="all" aria-pressed="true">Any</button>
+            <button type="button" class="q-pill" data-quick="pure" aria-pressed="false">Pure Blood 85%+</button>
+            <button type="button" class="q-pill" data-quick="fresh" aria-pressed="false">Updated 24h</button>
+            <button type="button" class="q-pill" data-quick="mit" aria-pressed="false">MIT Licensed</button>
+          </div>
+          <button type="button" id="surprise-btn" class="btn btn-secondary btn-sm">Surprise me ↗</button>
+        </div>
       </search>
 
       <div class="results-meta">
@@ -226,6 +276,32 @@
         <button type="button" id="load-more-btn" class="btn btn-secondary">Load more repositories</button>
       </div>
     </section>
+
+    <!-- Submit / Badge CTA -->
+    <section id="submit" class="section shell">
+      <div class="submit-banner">
+        <div class="submit-copy">
+          <p class="eyebrow">Open Community Index</p>
+          <h2>Built something in <span class="text-crimson">Blood</span>?</h2>
+          <p>Add the <code>blood-lang</code> topic to your repo for automatic daily discovery at <code>06:00 UTC</code>, or submit directly for Featured Spotlight review. Grab the README badge below to link back to your card.</p>
+          <div class="submit-actions">
+            <a href="https://github.com/TechDev009/awesome-blood/issues/new?template=submit-project.yml" target="_blank" rel="noopener" class="btn btn-primary">Submit your repo</a>
+            <button type="button" class="btn btn-secondary copy-btn" data-copy="[![Listed in Awesome Blood](https://img.shields.io/badge/Listed%20in-Awesome%20Blood-c81e32?style=flat-square)](https://techdev009.github.io/awesome-blood/)">
+              <span>Copy README badge</span>
+              <span class="copy-hint">MD</span>
+            </button>
+          </div>
+        </div>
+        <div class="badge-preview" aria-hidden="true">
+          <span class="bp-label mono">Your project badge</span>
+          <div class="bp-pill">
+            <span class="bp-left">Listed in</span>
+            <span class="bp-right">Awesome Blood</span>
+          </div>
+          <span class="bp-sub mono">Auto-synced · Free · MIT</span>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -243,8 +319,8 @@
     </div>
   </footer>
 
-  <!-- Native Modal Dialog for Repository Details -->
-  <dialog id="repo-dialog" class="repo-dialog" closedby="any" aria-labelledby="dialog-title">
+  <!-- Native Modal Dialog for Repository Details & Share Card Kit -->
+  <dialog id="repo-dialog" class="repo-dialog repo-dialog-wide" closedby="any" aria-labelledby="dialog-title">
     <div class="dialog-inner">
       <div class="dialog-head">
         <div>
@@ -256,26 +332,53 @@
         </form>
       </div>
 
-      <p id="dialog-desc" class="dialog-desc"></p>
+      <div class="dialog-split">
+        <!-- Left Pane: Shareable Branded Social Card Kit -->
+        <div class="share-pane">
+          <div class="share-canvas-wrap">
+            <canvas id="share-canvas" width="1200" height="630" aria-label="Shareable social card preview"></canvas>
+          </div>
 
-      <div class="dialog-badges" id="dialog-badges"></div>
+          <div class="persona-toggle" role="group" aria-label="Post perspective">
+            <button type="button" class="persona-btn active" data-persona="creator" aria-pressed="true">I built this</button>
+            <button type="button" class="persona-btn" data-persona="sharer" aria-pressed="false">I&rsquo;m sharing it</button>
+          </div>
 
-      <dl class="dialog-metrics" id="dialog-metrics"></dl>
+          <label for="share-text" class="sr-only">Draft X post text</label>
+          <textarea id="share-text" class="share-textarea" rows="3"></textarea>
 
-      <div class="dialog-cmd-box">
-        <div class="cmd-head">
-          <span class="mono" id="dialog-cmd-label">Clone repository</span>
-          <button type="button" class="copy-btn-inline" id="dialog-copy-cmd">Copy</button>
+          <div class="share-actions">
+            <a id="share-x-btn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Post on X ↗</a>
+            <button type="button" id="share-copy-img" class="btn btn-secondary btn-sm">Copy image</button>
+            <button type="button" id="share-dl-img" class="btn btn-secondary btn-sm">Save PNG</button>
+            <button type="button" id="share-copy-link" class="btn btn-ghost btn-sm">Copy link</button>
+          </div>
         </div>
-        <pre role="region" aria-label="Command" tabindex="0"><code id="dialog-cmd" class="mono"></code></pre>
-      </div>
 
-      <div class="dialog-actions">
-        <a id="dialog-gh-link" href="#" target="_blank" rel="noopener" class="btn btn-primary">Open on GitHub</a>
-        <a id="dialog-home-link" href="#" target="_blank" rel="noopener" class="btn btn-secondary" hidden>Project Website</a>
-        <form method="dialog" class="dialog-done-form">
-          <button type="submit" class="btn btn-ghost">Close</button>
-        </form>
+        <!-- Right Pane: Details, Metrics & Clone Command -->
+        <div class="details-pane">
+          <p id="dialog-desc" class="dialog-desc"></p>
+
+          <div class="dialog-badges" id="dialog-badges"></div>
+
+          <dl class="dialog-metrics" id="dialog-metrics"></dl>
+
+          <div class="dialog-cmd-box">
+            <div class="cmd-head">
+              <span class="mono" id="dialog-cmd-label">Clone repository</span>
+              <button type="button" class="copy-btn-inline" id="dialog-copy-cmd">Copy</button>
+            </div>
+            <pre role="region" aria-label="Command" tabindex="0"><code id="dialog-cmd" class="mono"></code></pre>
+          </div>
+
+          <div class="dialog-actions">
+            <a id="dialog-gh-link" href="#" target="_blank" rel="noopener" class="btn btn-primary">★ Star on GitHub</a>
+            <a id="dialog-home-link" href="#" target="_blank" rel="noopener" class="btn btn-secondary" hidden>Project Website</a>
+            <form method="dialog" class="dialog-done-form">
+              <button type="submit" class="btn btn-ghost">Close</button>
+            </form>
+          </div>
+        </div>
       </div>
     </div>
   </dialog>
