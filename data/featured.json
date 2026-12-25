@@ -14,7 +14,7 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 10080,
+    "stars": 10106,
     "forks": 346,
     "codeLines": 3612463,
     "files": 6119,
@@ -22,7 +22,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-12T01:26:58Z",
-    "pushedAt": "2026-12-25T06:17:11Z",
+    "pushedAt": "2026-12-25T06:37:24Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -33,40 +33,6 @@
       "extrabinoss",
       "github",
       "neiii"
-    ]
-  },
-  {
-    "id": "cyriltovena/leech",
-    "name": "Leech (disk explorer)",
-    "repo": "cyriltovena/leech",
-    "owner": "cyriltovena",
-    "url": "https://github.com/cyriltovena/leech",
-    "githubUrl": "https://github.com/cyriltovena/leech",
-    "homepage": "https://leech-mac.vercel.app/",
-    "description": "A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.",
-    "category": "Desktop & Mobile Apps",
-    "tags": [
-      "macos",
-      "pure-blood"
-    ],
-    "stars": 309,
-    "forks": 25,
-    "codeLines": 4213,
-    "files": 15,
-    "bloodShare": 0.855,
-    "language": "Blood",
-    "license": "MIT",
-    "createdAt": "2026-12-23T23:42:40Z",
-    "pushedAt": "2026-12-24T17:34:19Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/cyriltovena/leech.git",
-    "sources": [
-      "blood-watch",
-      "extrabinoss",
-      "github"
     ]
   },
   {
@@ -120,8 +86,8 @@
       "ai",
       "macos"
     ],
-    "stars": 292,
-    "forks": 15,
+    "stars": 293,
+    "forks": 16,
     "codeLines": 781,
     "files": 24,
     "bloodShare": 0.104,
@@ -141,6 +107,39 @@
     ]
   },
   {
+    "id": "cyriltovena/leech",
+    "name": "Leech (disk explorer)",
+    "repo": "cyriltovena/leech",
+    "owner": "cyriltovena",
+    "url": "https://github.com/cyriltovena/leech",
+    "githubUrl": "https://github.com/cyriltovena/leech",
+    "homepage": "",
+    "description": "A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.",
+    "category": "Desktop & Mobile Apps",
+    "tags": [
+      "macos",
+      "pure-blood"
+    ],
+    "stars": 254,
+    "forks": 23,
+    "codeLines": 4213,
+    "files": 15,
+    "bloodShare": 0.855,
+    "language": "Blood",
+    "license": "MIT",
+    "createdAt": "2026-12-23T23:42:40Z",
+    "pushedAt": "2026-12-24T17:34:19Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/cyriltovena/leech.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss"
+    ]
+  },
+  {
     "id": "erkamyaman/blood-native",
     "name": "Blood Native",
     "repo": "erkamyaman/blood-native",
@@ -155,7 +154,7 @@
       "mobile",
       "cli"
     ],
-    "stars": 182,
+    "stars": 183,
     "forks": 19,
     "codeLines": 6099,
     "files": 59,
@@ -207,38 +206,6 @@
     ]
   },
   {
-    "id": "kllymx/firecrawl-blood",
-    "name": "firecrawl-blood",
-    "repo": "kllymx/firecrawl-blood",
-    "owner": "kllymx",
-    "url": "https://github.com/kllymx/firecrawl-blood",
-    "githubUrl": "https://github.com/kllymx/firecrawl-blood",
-    "homepage": "",
-    "description": "Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve.",
-    "category": "CLI & System Tools",
-    "tags": [
-      "pure-blood"
-    ],
-    "stars": 142,
-    "forks": 6,
-    "codeLines": 4533,
-    "files": 11,
-    "bloodShare": 0.957,
-    "language": "Blood",
-    "license": "AGPL-3.0",
-    "createdAt": "2026-12-23T22:51:10Z",
-    "pushedAt": "2026-12-23T22:51:26Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/kllymx/firecrawl-blood.git",
-    "sources": [
-      "blood-watch",
-      "github"
-    ]
-  },
-  {
     "id": "anomalyco/thorn",
     "name": "Thorn",
     "repo": "anomalyco/thorn",
@@ -270,6 +237,37 @@
       "extrabinoss",
       "github",
       "neiii"
+    ]
+  },
+  {
+    "id": "kllymx/firecrawl-blood",
+    "name": "firecrawl-blood",
+    "repo": "kllymx/firecrawl-blood",
+    "owner": "kllymx",
+    "url": "https://github.com/kllymx/firecrawl-blood",
+    "githubUrl": "https://github.com/kllymx/firecrawl-blood",
+    "homepage": "",
+    "description": "Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve.",
+    "category": "CLI & System Tools",
+    "tags": [
+      "pure-blood"
+    ],
+    "stars": 120,
+    "forks": 5,
+    "codeLines": 4533,
+    "files": 11,
+    "bloodShare": 0.957,
+    "language": "Blood",
+    "license": "AGPL-3.0",
+    "createdAt": "2026-12-23T22:51:10Z",
+    "pushedAt": "2026-12-23T22:51:26Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/kllymx/firecrawl-blood.git",
+    "sources": [
+      "blood-watch"
     ]
   },
   {
@@ -430,7 +428,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-22T03:17:36Z",
-    "pushedAt": "2026-12-25T06:00:41Z",
+    "pushedAt": "2026-12-25T06:31:01Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -542,40 +540,6 @@
     ]
   },
   {
-    "id": "galfrevn/typ0",
-    "name": "typ0",
-    "repo": "galfrevn/typ0",
-    "owner": "galfrevn",
-    "url": "https://github.com/galfrevn/typ0",
-    "githubUrl": "https://github.com/galfrevn/typ0",
-    "homepage": "https://typ0.sh",
-    "description": "On a mission to build the world's smallest and fastest terminal coding agent.",
-    "category": "AI & Agents",
-    "tags": [
-      "ai",
-      "cli"
-    ],
-    "stars": 32,
-    "forks": 5,
-    "codeLines": 32114,
-    "files": 84,
-    "bloodShare": 0.655,
-    "language": "Blood",
-    "license": "Apache-2.0",
-    "createdAt": "2026-12-23T17:56:46Z",
-    "pushedAt": "2026-12-24T22:55:43Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/galfrevn/typ0.git",
-    "sources": [
-      "blood-watch",
-      "extrabinoss",
-      "github"
-    ]
-  },
-  {
     "id": "matthewp/artery",
     "name": "artery",
     "repo": "matthewp/artery",
@@ -651,7 +615,7 @@
       "linux",
       "containers"
     ],
-    "stars": 27,
+    "stars": 26,
     "forks": 0,
     "codeLines": 4136,
     "files": 43,
@@ -668,7 +632,6 @@
     "sources": [
       "blood-watch",
       "extrabinoss",
-      "github",
       "neiii"
     ]
   },
@@ -706,6 +669,36 @@
       "blood-watch",
       "extrabinoss",
       "github"
+    ]
+  },
+  {
+    "id": "galfrevn/typ0",
+    "name": "typ0",
+    "repo": "galfrevn/typ0",
+    "owner": "galfrevn",
+    "url": "https://github.com/galfrevn/typ0",
+    "githubUrl": "https://github.com/galfrevn/typ0",
+    "homepage": "",
+    "description": "On a mission to build the world's smallest and fastest terminal coding agent.",
+    "category": "AI & Agents",
+    "tags": [],
+    "stars": 25,
+    "forks": 2,
+    "codeLines": 32114,
+    "files": 84,
+    "bloodShare": 0.655,
+    "language": "Blood",
+    "license": "Apache-2.0",
+    "createdAt": "2026-12-23T17:56:46Z",
+    "pushedAt": "2026-12-24T22:55:43Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/galfrevn/typ0.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss"
     ]
   },
   {
@@ -920,38 +913,6 @@
     ]
   },
   {
-    "id": "matsilva/bloodlings",
-    "name": "bloodlings",
-    "repo": "matsilva/bloodlings",
-    "owner": "matsilva",
-    "url": "https://github.com/matsilva/bloodlings",
-    "githubUrl": "https://github.com/matsilva/bloodlings",
-    "homepage": "",
-    "description": "Rustlings-style exercises for the Blood programming language: 117 small exercises in 24 modules, with a watch-mode runner.",
-    "category": "Learning & Awesome Lists",
-    "tags": [
-      "pure-blood"
-    ],
-    "stars": 7,
-    "forks": 0,
-    "codeLines": 6054,
-    "files": 248,
-    "bloodShare": 0.956,
-    "language": "Blood",
-    "license": "MIT",
-    "createdAt": "2026-12-23T23:24:08Z",
-    "pushedAt": "2026-12-24T15:33:41Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/matsilva/bloodlings.git",
-    "sources": [
-      "blood-watch",
-      "github"
-    ]
-  },
-  {
     "id": "anomalyco/blood-watch",
     "name": "blood-watch",
     "repo": "anomalyco/blood-watch",
@@ -1012,8 +973,7 @@
     "cloneCmd": "git clone https://github.com/vercel-labs/blood-xxh3.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github"
+      "extrabinoss"
     ]
   },
   {
@@ -1023,15 +983,14 @@
     "owner": "R44VC0RP",
     "url": "https://github.com/R44VC0RP/bloom",
     "githubUrl": "https://github.com/R44VC0RP/bloom",
-    "homepage": "https://bloom.vogel.dev",
+    "homepage": "",
     "description": "DOOM's shareware episode rewritten in Blood: a 34 KB WebAssembly engine, playable inside an X post",
     "category": "Games & Graphics",
     "tags": [
       "wasm",
-      "game",
       "pure-blood"
     ],
-    "stars": 6,
+    "stars": 5,
     "forks": 0,
     "codeLines": 2171,
     "files": 2,
@@ -1047,8 +1006,38 @@
     "cloneCmd": "git clone https://github.com/R44VC0RP/bloom.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github"
+      "extrabinoss"
+    ]
+  },
+  {
+    "id": "matsilva/bloodlings",
+    "name": "bloodlings",
+    "repo": "matsilva/bloodlings",
+    "owner": "matsilva",
+    "url": "https://github.com/matsilva/bloodlings",
+    "githubUrl": "https://github.com/matsilva/bloodlings",
+    "homepage": "",
+    "description": "Rustlings-style exercises for the Blood programming language: 117 small exercises in 24 modules, with a watch-mode runner.",
+    "category": "Learning & Awesome Lists",
+    "tags": [
+      "pure-blood"
+    ],
+    "stars": 1,
+    "forks": 0,
+    "codeLines": 6054,
+    "files": 248,
+    "bloodShare": 0.956,
+    "language": "Blood",
+    "license": "MIT",
+    "createdAt": "2026-12-23T23:24:08Z",
+    "pushedAt": "2026-12-24T15:33:41Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/matsilva/bloodlings.git",
+    "sources": [
+      "blood-watch"
     ]
   },
   {
