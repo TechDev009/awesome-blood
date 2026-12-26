@@ -481,12 +481,39 @@ def fetch_github_search(dest: Path) -> list[dict[str, Any]]:
     """Query GitHub Search API for fresh Blood language repos & star counts."""
     queries = [
         "topic:blood-lang+created:>2026-12-10",
+        "topic:bloodlang+created:>2026-12-10",
+        "topic:blood+created:>2026-12-11",
         "blood-lang+created:>2026-12-10",
         '"written+in+Blood"+created:>2026-12-10',
+        '"built+in+Blood"+created:>2026-12-10',
+        '"built+with+Blood"+created:>2026-12-10',
         '"anomalyco/blood"+created:>2026-12-10',
         "awesome-blood+created:>2026-12-10",
     ]
     found: dict[str, dict[str, Any]] = {}
+    # Always include fresh org repos for anomalyco so official stars/forks never go stale
+    org_repos = gh_api("orgs/anomalyco/repos?per_page=100&sort=updated")
+    if isinstance(org_repos, list):
+        for r in org_repos:
+            fn = r.get("full_name")
+            if not fn:
+                continue
+            found[fn.lower()] = {
+                "full_name": fn,
+                "name": r.get("name") or fn.split("/")[-1],
+                "owner": (r.get("owner") or {}).get("login") or fn.split("/")[0],
+                "description": r.get("description") or "",
+                "url": r.get("html_url") or f"https://github.com/{fn}",
+                "homepage": r.get("homepage") or "",
+                "stars": int(r.get("stargazers_count") or 0),
+                "forks": int(r.get("forks_count") or 0),
+                "language": r.get("language") or "Blood",
+                "license": (r.get("license") or {}).get("spdx_id") if isinstance(r.get("license"), dict) else "",
+                "topics": r.get("topics") or [],
+                "created_at": r.get("created_at") or "",
+                "pushed_at": r.get("pushed_at") or "",
+                "archived": bool(r.get("archived")),
+            }
     for q in queries:
         for page in (1, 2):
             data = gh_api(f"search/repositories?q={q}&sort=stars&order=desc&per_page=100&page={page}")
@@ -816,14 +843,43 @@ def main() -> None:
     core_info = bw.get("core", {})
     releases = core_info.get("releases", [])
     latest_release = releases[-1]["tag"] if releases else "v0.0.22"
+    core_stars = int(core_info.get("stars", 0))
+    core_forks = int(core_info.get("forks", 0))
+    star_history = list(bw.get("starHistory", []))
+    now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    snapshot_date = bw.get("date") or dt.date.today().isoformat()
+
+    # Override core stats & latest release with live GitHub API when online
+    if not args.from_cache:
+        live_core = gh_api("repos/anomalyco/blood")
+        if isinstance(live_core, dict) and live_core.get("stargazers_count"):
+            core_stars = max(core_stars, int(live_core["stargazers_count"]))
+            core_forks = max(core_forks, int(live_core.get("forks_count") or 0))
+            snapshot_date = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+            # Keep anomalyco/blood row itself synced with live stars
+            for item in final_items:
+                if item["id"].lower() == "anomalyco/blood":
+                    item["stars"] = core_stars
+                    item["forks"] = core_forks
+                    break
+            # Append live point to starHistory if newer
+            if not star_history or star_history[-1].get("stars", 0) < core_stars:
+                star_history.append({"at": now_iso, "stars": core_stars})
+        live_rel = gh_api("repos/anomalyco/blood/releases/latest")
+        if isinstance(live_rel, dict) and live_rel.get("tag_name"):
+            latest_release = live_rel["tag_name"]
+
+    # Re-sort after live core star refresh and recompute totals
+    final_items.sort(key=lambda x: (x["stars"], x["codeLines"], x["id"].lower()), reverse=True)
+    total_stars = sum(x["stars"] for x in final_items)
 
     # Deduplicated ecosystem LOC from blood-watch when available
     dedup_loc = int((bw.get("totals") or {}).get("codeLines") or total_loc)
 
     # Build clean metadata object
     meta = {
-        "generatedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "snapshotDate": bw.get("date") or dt.date.today().isoformat(),
+        "generatedAt": now_iso,
+        "snapshotDate": snapshot_date,
         "totalRepos": len(final_items),
         "curatedRepos": len(curated_items),
         "featuredRepos": len(featured_items),
@@ -832,14 +888,14 @@ def main() -> None:
         "totalCodeLines": dedup_loc,
         "grossCodeLines": total_loc,
         "totalStars": total_stars,
-        "coreStars": core_info.get("stars", 10079),
-        "coreForks": core_info.get("forks", 346),
+        "coreStars": core_stars,
+        "coreForks": core_forks,
         "latestRelease": latest_release,
         "categories": [
             {"name": c, "count": cat_counts[c]} for c in CATEGORY_ORDER if cat_counts[c] > 0
         ],
         "repoCreation": bw.get("repoCreation", []),
-        "starHistory": bw.get("starHistory", []),
+        "starHistory": star_history,
         "coreAreas": core_info.get("areas", []),
     }
 
@@ -1001,7 +1057,7 @@ def generate_readme(meta: dict[str, Any], items: list[dict[str, Any]]) -> str:
     lines.append("1. Make your repository **public** on GitHub.")
     lines.append("2. Add the **`blood-lang`** topic under your repo's **About → Topics** settings.")
     lines.append("3. Write a concise one-sentence description and include a `README.md`.")
-    lines.append("4. Our daily [GitHub Actions sync](.github/workflows/sync.yml) automatically picks up new repos from `blood-watch` and GitHub Search every morning at `06:00 UTC` and redeploys the site.")
+    lines.append("4. Our automated [GitHub Actions sync](.github/workflows/sync.yml) picks up new repos from `blood-watch`, community awesome lists, and GitHub Search every 6 hours and redeploys the site.")
     lines.append("")
     lines.append("### Option 2 — Submit via Issue *(Fastest for Curated / Featured Review)*")
     lines.append("")
