@@ -8,7 +8,7 @@
 
 [![Live Website](https://img.shields.io/badge/Live%20Website-Explore%20Directory-c81e32?style=for-the-badge&logo=githubpages&logoColor=white)](https://techdev009.github.io/awesome-blood/) [![Submit a Repo](https://img.shields.io/badge/Submit%20a%20Repo-Get%20Listed-18181b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TechDev009/awesome-blood/issues/new?template=submit-project.yml)
 
-![Repos](https://img.shields.io/badge/repos-1,494-bf1a2d?style=flat-square) ![Curated](https://img.shields.io/badge/curated-395-18181b?style=flat-square) ![Blood LOC](https://img.shields.io/badge/Blood%20LOC-36.1M-9f1239?style=flat-square) ![Builders](https://img.shields.io/badge/builders-980-3f3f46?style=flat-square) ![Core](https://img.shields.io/badge/core-v0.0.24-27272a?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-4b5563?style=flat-square)
+![Repos](https://img.shields.io/badge/repos-1,500-bf1a2d?style=flat-square) ![Curated](https://img.shields.io/badge/curated-398-18181b?style=flat-square) ![Blood LOC](https://img.shields.io/badge/Blood%20LOC-36.1M-9f1239?style=flat-square) ![Builders](https://img.shields.io/badge/builders-983-3f3f46?style=flat-square) ![Core](https://img.shields.io/badge/core-v0.0.24-27272a?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-4b5563?style=flat-square)
 
 [**Browse Website**](https://techdev009.github.io/awesome-blood/) · [Featured](#featured-spotlight) · [Categories](#contents) · [Add Your Repo](#how-to-get-your-repo-added) · [Official Docs](https://blood-lang.org) · [Core Repo](https://github.com/anomalyco/blood)
 
@@ -18,11 +18,11 @@
 
 ## Ecosystem Snapshot
 
-> Blood launched in **December 2026** as an early pre-alpha systems language — no garbage collector, no lifetime parameters, typed effects (`needs` / `fails`), structured concurrency, and native + WebAssembly output. It has already crossed **13,513 core stars**.
+> Blood launched in **December 2026** as an early pre-alpha systems language — no garbage collector, no lifetime parameters, typed effects (`needs` / `fails`), structured concurrency, and native + WebAssembly output. It has already crossed **13,577 core stars**.
 
 | Verified Repos | Curated Picks | Official Anomaly | Deduplicated Blood LOC | Builders | Core Release |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **1,494** | **395** | **16** | **36.1M** | **980** | **`v0.0.24`** |
+| **1,500** | **398** | **16** | **36.1M** | **983** | **`v0.0.24`** |
 
 ## Interactive Website
 
@@ -38,9 +38,9 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 
 | Project | Category | Stars | Blood LOC | Description |
 |---|---|---:|---:|---|
-| **[Blood](https://github.com/anomalyco/blood)** `official` | Official & Core | 13,513 | 3.6M | A stupidly fast language for building anything. |
-| **[Leech (disk explorer)](https://github.com/cyriltovena/leech)** | Desktop & Mobile Apps | 390 | 4.2k | A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches. |
-| **[Blood Native](https://github.com/erkamyaman/blood-native)** | Libraries & Packages | 358 | 6.1k | Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native. |
+| **[Blood](https://github.com/anomalyco/blood)** `official` | Official & Core | 13,577 | 3.6M | A stupidly fast language for building anything. |
+| **[Leech (disk explorer)](https://github.com/cyriltovena/leech)** | Desktop & Mobile Apps | 391 | 4.2k | A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches. |
+| **[Blood Native](https://github.com/erkamyaman/blood-native)** | Libraries & Packages | 361 | 6.1k | Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native. |
 | **[Crypt](https://github.com/anomalyco/crypt)** `official` | Desktop & Mobile Apps | 316 | 157.9k | A local-first mail client: a server on each of your machines, any app as a window onto it. |
 | **[native-kit](https://github.com/danielwh2/native-kit)** | Libraries & Packages | 233 | 781 | Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood. |
 | **[torrential](https://github.com/nexxeln/torrential)** | Desktop & Mobile Apps | 181 | 87.0k | Find films and shows, and watch them on your computer, phone, or TV while they download. |
@@ -55,31 +55,31 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 | **[typ0](https://github.com/galfrevn/typ0)** | AI & Agents | 52 | 32.1k | On a mission to build the world's smallest and fastest terminal coding agent. |
 | **[btorrent](https://github.com/nexxeln/btorrent)** | Libraries & Packages | 47 | 130.2k | BitTorrent library in Blood |
 | **[Blood Transfusion](https://github.com/robzilla1738/blood-transfusion)** | CLI & System Tools | 47 | 4.5k | Send files between two computers with a short code. End-to-end encrypted, no accounts. Written in Blood, with a small desktop window in Rust. |
+| **[blood-computer-use](https://github.com/robzilla1738/blood-computer-use)** | AI & Agents | 39 | 2.6k | Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and Blood package. |
 | **[bandage](https://github.com/anveld-dev/bandage)** | Tooling & DevEx | 38 | 7.6k | Finds dead code, unused dependencies, import cycles, repeated code and tangled functions in Blood workspaces. |
-| **[blood-computer-use](https://github.com/robzilla1738/blood-computer-use)** | AI & Agents | 38 | 2.6k | Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and Blood package. |
 | **[artery](https://github.com/matthewp/artery)** | Web & Servers | 31 | 8.0k | Cloudflare Workers in Blood |
 
 ## Contents
 
-[Official & Core](#official-core) (4) · [AI & Agents](#ai-agents) (37) · [CLI & System Tools](#cli-system-tools) (60) · [Desktop & Mobile Apps](#desktop-mobile-apps) (42) · [Web & Servers](#web-servers) (30) · [Libraries & Packages](#libraries-packages) (76) · [Databases & Data](#databases-data) (25) · [Compilers & Languages](#compilers-languages) (11) · [Games & Graphics](#games-graphics) (43) · [Hardware & Embedded](#hardware-embedded) (7) · [Tooling & DevEx](#tooling-devex) (43) · [Learning & Awesome Lists](#learning-awesome-lists) (17)
+[Official & Core](#official-core) (4) · [AI & Agents](#ai-agents) (38) · [CLI & System Tools](#cli-system-tools) (60) · [Desktop & Mobile Apps](#desktop-mobile-apps) (42) · [Web & Servers](#web-servers) (30) · [Libraries & Packages](#libraries-packages) (77) · [Databases & Data](#databases-data) (26) · [Compilers & Languages](#compilers-languages) (11) · [Games & Graphics](#games-graphics) (43) · [Hardware & Embedded](#hardware-embedded) (7) · [Tooling & DevEx](#tooling-devex) (43) · [Learning & Awesome Lists](#learning-awesome-lists) (17)
 
 ## Official & Core
 
-- **[Blood](https://github.com/anomalyco/blood)** `official` — A stupidly fast language for building anything. · ★ 13,513 · `3.6M LOC`
-- **[Blood benchmarks](https://github.com/anomalyco/blood-benchmarks)** `official` — Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, Zig, and Rattle · ★ 24 · `53.1k LOC`
+- **[Blood](https://github.com/anomalyco/blood)** `official` — A stupidly fast language for building anything. · ★ 13,577 · `3.6M LOC`
+- **[Blood benchmarks](https://github.com/anomalyco/blood-benchmarks)** `official` — Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, Zig, and Rattle · ★ 25 · `53.1k LOC`
 - **[blood-watch](https://github.com/anomalyco/blood-watch)** `official` — Track public Blood repositories on GitHub. Written in Blood. · ★ 21
 - **[tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood)** `official` — Tree-sitter grammar for Blood (generated parser mirror) · ★ 8
 
 ## AI & Agents
 
-- **[blood-browser](https://github.com/context-dot-dev/blood-browser)** — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file · ★ 1,943
-- **[napkin-canvas](https://github.com/rassul-red/napkin-canvas)** — A Mac app that shows the designs your coding agent makes: slides, web pages and app screens on one live board. Written in Blood, with no browser inside. · ★ 254
+- **[blood-browser](https://github.com/context-dot-dev/blood-browser)** — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file · ★ 1,975
+- **[napkin-canvas](https://github.com/rassul-red/napkin-canvas)** — A Mac app that shows the designs your coding agent makes: slides, web pages and app screens on one live board. Written in Blood, with no browser inside. · ★ 258
 - **[agent-coworker](https://github.com/mweinbach/agent-coworker)** — Terminal-first coworker agent (Bun + OpenTUI) · ★ 156 · `317.0k LOC`
 - **[microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood)** — The most atomic way to train and inference a GPT in pure, dependency-free Blood · ★ 116 · `943 LOC`
 - **[intentic](https://github.com/intentic/intentic)** — An open-source workspace for coding agents, running on your own machine. More work. Less AI waste. Same subscriptions. · ★ 108 · `246.4k LOC`
-- **[clot](https://github.com/isthisben/clot)** — 350 KB native macOS screen recorder + MCP server in Blood & Objective-C · ★ 90
+- **[clot](https://github.com/isthisben/clot)** — 350 KB native macOS screen recorder + MCP server in Blood & Objective-C · ★ 93
 - **[typ0](https://github.com/galfrevn/typ0)** — On a mission to build the world's smallest and fastest terminal coding agent. · ★ 52 · `32.1k LOC`
-- **[blood-computer-use](https://github.com/robzilla1738/blood-computer-use)** — Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and Blood package. · ★ 38 · `2.6k LOC`
+- **[blood-computer-use](https://github.com/robzilla1738/blood-computer-use)** — Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and Blood package. · ★ 39 · `2.6k LOC`
 - **[platelet](https://github.com/corasan/platelet)** — Pixel art tool for AI agents. Write a small text file, get sprites, every view and Godot exports. CLI and MCP server, written in Blood. · ★ 38
 - **[Dracula](https://github.com/danieljvdm/dracula)** — A resumable agent engine for Blood with typed tools, approval gates and SQLite recovery · ★ 24 · `7.2k LOC`
 - **[blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp)** — An MCP server written in Blood · ★ 19 · `2.8k LOC`
@@ -97,12 +97,12 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 - **[BloodTriage](https://github.com/0xkernveil/BloodTriage)** — Zero-download preflight security scanner for AI models & release binaries — inspect Hugging Face, Ollama, GGUF, Safetensors, Pickle, ONNX & diff revisions in seconds, built in Blood. · ★ 4 · `6.8k LOC`
 - **[Transfusion](https://github.com/KirinDave/transfusion)** — An experimental and slightly smarter version of llama-swap, written in Blood · ★ 4 · `5.7k LOC`
 - **[vein-engine](https://github.com/khalilelghoul01/vein-engine)** — The game engine that AI agents and people use together. Unity-like: editor, renderer, physics and game code, written in Blood 🩸. MIT. · ★ 4
+- **[cyclops](https://github.com/jimnguyendev/cyclops)** — A headless browser for agents, written from scratch in Blood. V8 runs the scripts, everything else is our own. No Chromium. · ★ 3 · `48.1k LOC`
 - **[tusk](https://github.com/ljt019/tusk)** — Inference engine built for Base Labs' SystemOne decision model family, written in Blood · ★ 3 · `27.8k LOC`
 - **[argos](https://github.com/ribelo/argos)** — Headless, window-centric virtual Wayland WM & MCP server for AI agents, written in Blood on top of bwl · ★ 3 · `10.2k LOC`
 - **[Tarot MCP in Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood)** — A Model Context Protocol (MCP) server for tarot card readings, written in Blood · ★ 3 · `2.4k LOC`
-- **[cyclops](https://github.com/jimnguyendev/cyclops)** — A headless browser for agents, written from scratch in Blood. V8 runs the scripts, everything else is our own. No Chromium. · ★ 2 · `48.1k LOC`
 - **[Sanguine (coding agent)](https://github.com/slb350/sanguine)** — A stupidly fast, extensible coding agent harness written natively in Blood (blood-lang.org) · ★ 2 · `41.3k LOC`
-- *…plus 7 more curated entries in [`data/repos.json`](data/repos.json) and the [interactive website](https://techdev009.github.io/awesome-blood/).*
+- *…plus 8 more curated entries in [`data/repos.json`](data/repos.json) and the [interactive website](https://techdev009.github.io/awesome-blood/).*
 
 ## CLI & System Tools
 
@@ -140,12 +140,12 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 
 ## Desktop & Mobile Apps
 
-- **[Leech (disk explorer)](https://github.com/cyriltovena/leech)** — A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches. · ★ 390 · `4.2k LOC`
+- **[Leech (disk explorer)](https://github.com/cyriltovena/leech)** — A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches. · ★ 391 · `4.2k LOC`
 - **[Crypt](https://github.com/anomalyco/crypt)** `official` — A local-first mail client: a server on each of your machines, any app as a window onto it. · ★ 316 · `157.9k LOC`
 - **[torrential](https://github.com/nexxeln/torrential)** — Find films and shows, and watch them on your computer, phone, or TV while they download. · ★ 181 · `87.0k LOC`
 - **[bone-native](https://github.com/tuancookiez-hub/bone-native)** — iPhone and Android apps in pure Blood. No Swift, Java, Kotlin or JavaScript files. · ★ 65
 - **[Bloodcast](https://github.com/ChloeVPin/Bloodcast)** — A small macOS launcher written in Blood, with native Liquid Glass. · ★ 60
-- **[venule](https://github.com/samar-58/venule)** — Write one app in Blood and run it on iPhone and Android · ★ 30
+- **[venule](https://github.com/samar-58/venule)** — Write one app in Blood and run it on iPhone and Android · ★ 31
 - **[Murmur](https://github.com/mattmartinez/Murmur)** — Background dictation for Hyprland, built in Blood. · ★ 18 · `23.3k LOC`
 - **[vein](https://github.com/atresnjo/vein)** — Like React Native, but for Blood: write your app in Blood and get real UIKit and AppKit views on iPhone and Mac. · ★ 17 · `126.0k LOC`
 - **[Bloodwork (disk usage)](https://github.com/needle-tools/bloodwork)** — Get your disk's bloodwork done. A native Mac app that shows your projects as living cells. Written in Blood, drawn with WebGPU. · ★ 13 · `21.8k LOC`
@@ -156,7 +156,7 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 - **[bloodscreen](https://github.com/tuancookiez-hub/bloodscreen)** — Screen recorder and demo editor for Windows 11, written in Blood. OpenScreen, rewritten: no Electron, no ffmpeg. · ★ 8
 - **[Clottr](https://github.com/maria-rcks/clottr)** — A small, fast screenshot tool for the Mac · ★ 7 · `8.9k LOC`
 - **[Blood Launcher](https://github.com/davidpdrsn/blood-launcher)** — A keyboard launcher for macOS, written in Blood · ★ 7 · `2.7k LOC`
-- **[Vein](https://github.com/goamaan/Vein)** — A fast, small Finder alternative for macOS, written in Blood · ★ 7
+- **[Vein](https://github.com/goamaan/Vein)** — A fast, native Finder replacement for macOS, written in Blood. Work in two folders at once, see what’s taking up space and undo changes even after you quit. · ★ 7
 - **[taskmgr-blood](https://github.com/Hona/taskmgr-blood)** — Native Windows 11 Task Manager replica built in Blood (pkg/ui) with a zero-GPU-DLL CPU renderer · ★ 6 · `9.8k LOC`
 - **[Blood Messages](https://github.com/peterpme/blood-messages)** — The iMessage app rebuilt in Blood Lang · ★ 6 · `1.7k LOC`
 - **[muoi](https://github.com/louishuyng/muoi)** — Muỗi (Muoi) is an open-source keyboard launcher for macOS and a small Raycast alternative. Apps, files, clipboard, notes and extensions, and it kills the app eating your CPU. Written in Blood. · ★ 6
@@ -175,7 +175,7 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 ## Web & Servers
 
 - **[artery](https://github.com/matthewp/artery)** — Cloudflare Workers in Blood · ★ 31 · `8.0k LOC`
-- **[blood-code](https://github.com/decocereus/blood-code)** — Custom frontend for T3 Code, written in Blood and compiled to WebAssembly. · ★ 25
+- **[blood-code](https://github.com/decocereus/blood-code)** — Custom frontend for T3 Code, written in Blood and compiled to WebAssembly. · ★ 26
 - **[BLADE](https://github.com/ryuzcorp/blade)** — Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood · ★ 20 · `21.5k LOC`
 - **[hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood)** — A web framework for Blood. Write your API once and get the server, OpenAPI, MCP server and tools, auth stack, a CLI and typed clients in 15 languages · ★ 15 · `30.8k LOC`
 - **[discord.blood](https://github.com/infinitytmbots/discord.blood)** — Lightning-blaze Discord bot library is built in Blood Lang. Slash commands, components, typed events, automatic sharding, Redis and offline testing. · ★ 13 · `26.9k LOC`
@@ -207,7 +207,7 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 
 ## Libraries & Packages
 
-- **[Blood Native](https://github.com/erkamyaman/blood-native)** — Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native. · ★ 358 · `6.1k LOC`
+- **[Blood Native](https://github.com/erkamyaman/blood-native)** — Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native. · ★ 361 · `6.1k LOC`
 - **[native-kit](https://github.com/danielwh2/native-kit)** — Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood. · ★ 233 · `781 LOC`
 - **[Batatui](https://github.com/orhun/batatui)** — A Blood library for cooking up terminal user interfaces (rewrite of Ratatui) · ★ 93 · `6.6k LOC`
 - **[btorrent](https://github.com/nexxeln/btorrent)** — BitTorrent library in Blood · ★ 47 · `130.2k LOC`
@@ -237,15 +237,15 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 - **[cells](https://github.com/ewgenius/cells)** — Entity Component System framework in pure Blood · ★ 4
 - **[bloodcn](https://github.com/dazacode/bloodcn)** — shadcn/ui for the Blood programming language: 61 native, accessible UI components, 8 themes in light/dark, zero-allocation frames, headless tests. · ★ 4
 - **[bloodbond](https://github.com/irlserver/bloodbond)** — SRTLA bonding sender written in Blood. A drop-in rewrite of srtla_send. · ★ 3 · `14.5k LOC`
-- *…plus 46 more curated entries in [`data/repos.json`](data/repos.json) and the [interactive website](https://techdev009.github.io/awesome-blood/).*
+- *…plus 47 more curated entries in [`data/repos.json`](data/repos.json) and the [interactive website](https://techdev009.github.io/awesome-blood/).*
 
 ## Databases & Data
 
 - **[BloodDB](https://github.com/0xkernveil/BloodDB)** — Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood. · ★ 96 · `5.2k LOC`
 - **[iceblood](https://github.com/nicosuave/iceblood)** — An Iceberg native OLAP engine compatible with DuckDB SQL dialect written in Blood · ★ 24 · `227.3k LOC`
 - **[bediz](https://github.com/code-a-man/bediz)** — A high-performance 2D graphics engine written in Blood. · ★ 21
+- **[bloodcast](https://github.com/lassejlv/bloodcast)** — A better spotlight for your mac, written in Blood. Cross-platform too. · ★ 17
 - **[Pulse](https://github.com/SnaetWarre/pulse)** — Pulse: if it stops, you're dead. A Redis-compatible in-memory store written in Blood. · ★ 16 · `43.2k LOC`
-- **[bloodcast](https://github.com/lassejlv/bloodcast)** — A better spotlight for your mac, written in Blood. Cross-platform too. · ★ 15
 - **[indexer](https://github.com/EkuboProtocol/indexer)** — Indexes Ekubo Protocol data on Starknet or EVM chains into a Postgres database · ★ 12 · `26.5k LOC`
 - **[Spatter](https://github.com/rvcas/spatter)** — A Drizzle-like type-safe SQL query builder for Blood · ★ 12 · `11.5k LOC`
 - **[mongo.blood](https://github.com/infinitytmbots/mongo.blood)** — A MongoDB client for Blood Lang. · ★ 10 · `6.5k LOC`
@@ -266,6 +266,7 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 - **[blood-hnsw](https://github.com/adonm/blood-hnsw)** — Pure-Blood (caps: []) SIMD f32x4 vector similarity (cosine/L2/IP) and HNSW approximate nearest-neighbor index · `2.6k LOC`
 - **[blood-xlsx](https://github.com/adonm/blood-xlsx)** — Pure-Blood (caps: []) Excel .xlsx spreadsheet reader and writer · `1.8k LOC`
 - **[blood-bm25](https://github.com/adonm/blood-bm25)** — Pure-Blood (caps: []) BM25 full-text search index with Roaring bitmaps, positional phrase/slop, prefix/fuzzy, and Zstd segments · `1.6k LOC`
+- **[bloodydb](https://github.com/TechDev009/bloodydb)** — Agent memory database with byte-compatible Rust and Blood engines
 
 ## Compilers & Languages
 
@@ -283,11 +284,11 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 
 ## Games & Graphics
 
-- **[bloodmotion](https://github.com/bikinmotion/bloodmotion)** — Hyperframes alternative, written in blood language, HTML to video engine, without a browser · ★ 73
+- **[bloodmotion](https://github.com/bikinmotion/bloodmotion)** — Hyperframes alternative, written in blood language, HTML to video engine, without a browser · ★ 77
 - **[Retina](https://github.com/BenGFly/retina)** — A GPU path tracer written in Blood, built for AI agents that make films · ★ 66 · `18.4k LOC`
 - **[Marrow](https://github.com/MarrowMC/marrow)** — A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. · ★ 65 · `728.6k LOC`
 - **[bloodyframes](https://github.com/tuancookiez-hub/bloodyframes)** — Videos from code, written in Blood: SVG, captions, footage, sound, shaders and 3D. Light enough to keep working while it draws. Windows first. · ★ 32 · `25.9k LOC`
-- **[bbox3d](https://github.com/Joseluk/bbox3d)** — The fastest 3D physics engine written in Blood. For games, with no FFI. · ★ 24 · `40.6k LOC`
+- **[bbox3d](https://github.com/Joseluk/bbox3d)** — The fastest 3D physics engine written in Blood. For games, with no FFI. · ★ 25 · `40.6k LOC`
 - **[bloodspatial](https://github.com/Skeegan123/bloodspatial)** — Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer. · ★ 23
 - **[Bones](https://github.com/spacemandev-git/bones-games-engine)** — AI-native game engine in Blood: native and WebGPU from one source · ★ 22 · `378.9k LOC`
 - **[sanguina](https://github.com/ismaelosuna7824/sanguina)** — Live wallpapers for macOS, written in Blood: video, web, shaders, Live2D and Wallpaper Engine scenes. A lighter rewrite of frame-rust. · ★ 14 · `60.8k LOC`
@@ -317,8 +318,8 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 
 ## Hardware & Embedded
 
-- **[llama.blood](https://github.com/Heman10x-NGU/llama.blood)** — llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs · ★ 134
-- **[skybleed](https://github.com/ribelo/skybleed)** — Pure-Blood CLI & MCP desktop reflex runner over argos/niri, Liquid AI d1.3, and embedded PsychoScript · ★ 38
+- **[llama.blood](https://github.com/Heman10x-NGU/llama.blood)** — llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs · ★ 135
+- **[skybleed](https://github.com/ribelo/skybleed)** — Pure-Blood CLI & MCP desktop reflex runner over argos/niri, Liquid AI d1.3, and embedded PsychoScript · ★ 42
 - **[marrow](https://github.com/codepawl/marrow)** — ML training and inference framework in Blood · ★ 8
 - **[Lark](https://github.com/adonm/lark)** — Tap-to-talk household voice instrument in pure Blood: ESP32-S3 VoCat touch terminals (native Xtensa Blood + ESP-IDF), local Parakeet STT & Phonon TTS, zero-LLM intercom, timers, w… · ★ 3 · `59.2k LOC`
 - **[sennctl](https://github.com/binoverfl0w/sennctl)** — Control Sennheiser MOMENTUM 5 headphones from the Linux terminal. Unofficial, written in Blood. · `76.7k LOC`
@@ -327,12 +328,12 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 
 ## Tooling & DevEx
 
-- **[flex](https://github.com/AZGDO/flex)** — Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA Pro 9.4, and Ghidra 12.2 · ★ 38 · `107.2k LOC`
+- **[flex](https://github.com/AZGDO/flex)** — Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA Pro 9.4, and Ghidra 12.2 · ★ 40 · `107.2k LOC`
 - **[bandage](https://github.com/anveld-dev/bandage)** — Finds dead code, unused dependencies, import cycles, repeated code and tangled functions in Blood workspaces. · ★ 38 · `7.6k LOC`
 - **[blood-nix](https://github.com/grisetio/blood-nix)** — Nix packages, modules, templates, and a hermetic builder for the Blood programming language · ★ 29 · `260 LOC`
 - **[bpip](https://github.com/tryalan-ai/bpip)** — A drop-in pip implementation written in Blood — ~3.7 MB native binary, 1.5x–7.1x faster than uv and 23x–67x faster than pip · ★ 24 · `18.6k LOC`
-- **[blood-scanner](https://github.com/hashgraph-online/blood-scanner)** — Static security scanner and trust scoring for Blood projects · ★ 20 · `9.7k LOC`
-- **[paint2blood](https://github.com/haalp/paint2blood)** — Paint your code in Blood. Check every function. Benchmark it. Port Python, Go, TypeScript and Rust to Blood, checked against the original. · ★ 18 · `10.9k LOC`
+- **[blood-scanner](https://github.com/hashgraph-online/blood-scanner)** — Static security scanner and trust scoring for Blood projects · ★ 21 · `9.7k LOC`
+- **[paint2blood](https://github.com/haalp/paint2blood)** — Paint your code in Blood. Check every function. Benchmark it. Port Python, Go, TypeScript and Rust to Blood, checked against the original. · ★ 19 · `10.9k LOC`
 - **[uv-blood](https://github.com/wired-layer-co-labs/uv-blood)** — Rewrite of uv in Blood · ★ 14 · `263.8k LOC`
 - **[dotfiles](https://github.com/louishuyng/dotfiles)** — Just Louis and his stupid setup. Before AI, it was cool. Now it's just an organized fake setup. · ★ 13 · `22.9k LOC`
 - **[bliggity](https://github.com/Den1zzDev/bliggity)** — Unofficial Blood fork & rewrite of ziggity — 0-subprocess Git reads via maria-rcks/bit and PR JSON via maria-rcks/bh · ★ 13 · `12.9k LOC`
@@ -361,7 +362,7 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 
 ## Learning & Awesome Lists
 
-- **[awesome-blood](https://github.com/hashgraph-online/awesome-blood)** — The best Awesome List for the Blood programming language including resources, tools, examples, documentation, and ecosystem projects curated by HOL and secured through the HOL Blood Scanner. · ★ 81 · `5.1k LOC`
+- **[awesome-blood](https://github.com/hashgraph-online/awesome-blood)** — The best Awesome List for the Blood programming language including resources, tools, examples, documentation, and ecosystem projects curated by HOL and secured through the HOL Blood Scanner. · ★ 83 · `5.1k LOC`
 - **[awesome-blood](https://github.com/neiii/awesome-blood)** — A curated list of apps, libraries, tools and articles for the Blood programming language · ★ 40
 - **[awesome-blood](https://github.com/ExtraBinoss/awesome-blood)** — A curated list of apps built with Blood, plus libraries, developer tools and learning resources. Browse the list on Blood Watch or submit a project via issue or pull request. · ★ 34 · `280 LOC`
 - **[awesome-blood](https://github.com/rbobillot/awesome-blood)** — A collaborative list of awesome Blood libraries, projects and resources. · ★ 28 · `2.5k LOC`
@@ -436,6 +437,6 @@ Cross-referenced and kept fresh with gratitude from:
 
 <div align="center">
 
-<sub>Independent community catalog · Not officially affiliated with Anomaly · Snapshot: <code>2026-12-26</code> · Updated: <code>2026-12-26T21:45:32Z</code> · <a href="LICENSE">MIT License</a></sub>
+<sub>Independent community catalog · Not officially affiliated with Anomaly · Snapshot: <code>2026-12-26</code> · Updated: <code>2026-12-26T22:23:16Z</code> · <a href="LICENSE">MIT License</a></sub>
 
 </div>

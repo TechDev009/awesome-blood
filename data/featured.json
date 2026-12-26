@@ -14,15 +14,15 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 13513,
-    "forks": 518,
+    "stars": 13577,
+    "forks": 521,
     "codeLines": 3612463,
     "files": 6119,
     "bloodShare": 0.959,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-12T01:26:58Z",
-    "pushedAt": "2026-12-26T21:45:27Z",
+    "pushedAt": "2026-12-26T22:23:07Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -49,8 +49,8 @@
       "macos",
       "pure-blood"
     ],
-    "stars": 390,
-    "forks": 33,
+    "stars": 391,
+    "forks": 34,
     "codeLines": 4213,
     "files": 15,
     "bloodShare": 0.855,
@@ -84,7 +84,7 @@
       "mobile",
       "cli"
     ],
-    "stars": 358,
+    "stars": 361,
     "forks": 43,
     "codeLines": 6099,
     "files": 59,
@@ -463,7 +463,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-22T03:17:36Z",
-    "pushedAt": "2026-12-26T21:41:26Z",
+    "pushedAt": "2026-12-26T22:16:34Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -497,7 +497,7 @@
     "language": "Blood",
     "license": "Apache-2.0",
     "createdAt": "2026-12-23T17:56:46Z",
-    "pushedAt": "2026-12-26T21:36:41Z",
+    "pushedAt": "2026-12-26T22:17:19Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -577,6 +577,42 @@
     ]
   },
   {
+    "id": "robzilla1738/blood-computer-use",
+    "name": "blood-computer-use",
+    "repo": "robzilla1738/blood-computer-use",
+    "owner": "robzilla1738",
+    "url": "https://github.com/robzilla1738/blood-computer-use",
+    "githubUrl": "https://github.com/robzilla1738/blood-computer-use",
+    "homepage": "",
+    "description": "Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and Blood package.",
+    "category": "AI & Agents",
+    "tags": [
+      "mcp",
+      "ai",
+      "macos",
+      "cli"
+    ],
+    "stars": 39,
+    "forks": 3,
+    "codeLines": 2562,
+    "files": 29,
+    "bloodShare": 0.495,
+    "language": "Objective-C",
+    "license": "MIT",
+    "createdAt": "2026-12-23T02:27:23Z",
+    "pushedAt": "2026-12-23T05:43:25Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/robzilla1738/blood-computer-use.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss",
+      "github"
+    ]
+  },
+  {
     "id": "anveld-dev/bandage",
     "name": "bandage",
     "repo": "anveld-dev/bandage",
@@ -606,42 +642,6 @@
     "sources": [
       "blood-watch",
       "extrabinoss"
-    ]
-  },
-  {
-    "id": "robzilla1738/blood-computer-use",
-    "name": "blood-computer-use",
-    "repo": "robzilla1738/blood-computer-use",
-    "owner": "robzilla1738",
-    "url": "https://github.com/robzilla1738/blood-computer-use",
-    "githubUrl": "https://github.com/robzilla1738/blood-computer-use",
-    "homepage": "",
-    "description": "Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and Blood package.",
-    "category": "AI & Agents",
-    "tags": [
-      "mcp",
-      "ai",
-      "macos",
-      "cli"
-    ],
-    "stars": 38,
-    "forks": 3,
-    "codeLines": 2562,
-    "files": 29,
-    "bloodShare": 0.495,
-    "language": "Objective-C",
-    "license": "MIT",
-    "createdAt": "2026-12-23T02:27:23Z",
-    "pushedAt": "2026-12-23T05:43:25Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/robzilla1738/blood-computer-use.git",
-    "sources": [
-      "blood-watch",
-      "extrabinoss",
-      "github"
     ]
   },
   {
@@ -756,7 +756,7 @@
       "ai",
       "zero-unsafe"
     ],
-    "stars": 24,
+    "stars": 25,
     "forks": 2,
     "codeLines": 53096,
     "files": 162,
