@@ -1,7 +1,7 @@
 [
   {
     "id": "anomalyco/blood",
-    "name": "Blood",
+    "name": "blood",
     "repo": "anomalyco/blood",
     "owner": "anomalyco",
     "url": "https://github.com/anomalyco/blood",
@@ -14,15 +14,15 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 13577,
-    "forks": 521,
+    "stars": 13584,
+    "forks": 522,
     "codeLines": 3612463,
     "files": 6119,
     "bloodShare": 0.959,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-12T01:26:58Z",
-    "pushedAt": "2026-12-26T22:23:07Z",
+    "pushedAt": "2026-12-26T22:26:54Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -30,14 +30,12 @@
     "cloneCmd": "git clone https://github.com/anomalyco/blood.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
+      "github"
     ]
   },
   {
     "id": "cyriltovena/leech",
-    "name": "Leech (disk explorer)",
+    "name": "leech",
     "repo": "cyriltovena/leech",
     "owner": "cyriltovena",
     "url": "https://github.com/cyriltovena/leech",
@@ -51,7 +49,7 @@
     ],
     "stars": 391,
     "forks": 34,
-    "codeLines": 4213,
+    "codeLines": 4187,
     "files": 15,
     "bloodShare": 0.855,
     "language": "Blood",
@@ -65,20 +63,19 @@
     "cloneCmd": "git clone https://github.com/cyriltovena/leech.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github"
     ]
   },
   {
     "id": "erkamyaman/blood-native",
-    "name": "Blood Native",
+    "name": "blood-native",
     "repo": "erkamyaman/blood-native",
     "owner": "erkamyaman",
     "url": "https://github.com/erkamyaman/blood-native",
     "githubUrl": "https://github.com/erkamyaman/blood-native",
     "homepage": "",
     "description": "Build native iOS and Android apps in Blood with Expo. Up to 13\u00d7 faster than React Native.",
-    "category": "Libraries & Packages",
+    "category": "Databases & Data",
     "tags": [
       "wasm",
       "mobile",
@@ -100,14 +97,12 @@
     "cloneCmd": "git clone https://github.com/erkamyaman/blood-native.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
+      "github"
     ]
   },
   {
     "id": "anomalyco/crypt",
-    "name": "Crypt",
+    "name": "crypt",
     "repo": "anomalyco/crypt",
     "owner": "anomalyco",
     "url": "https://github.com/anomalyco/crypt",
@@ -123,7 +118,7 @@
     ],
     "stars": 316,
     "forks": 26,
-    "codeLines": 157870,
+    "codeLines": 157868,
     "files": 516,
     "bloodShare": 0.877,
     "language": "Blood",
@@ -137,9 +132,7 @@
     "cloneCmd": "git clone https://github.com/anomalyco/crypt.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
+      "github"
     ]
   },
   {
@@ -151,7 +144,7 @@
     "githubUrl": "https://github.com/danielwh2/native-kit",
     "homepage": "",
     "description": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
-    "category": "Libraries & Packages",
+    "category": "Hardware & Embedded",
     "tags": [
       "macos"
     ],
@@ -170,8 +163,7 @@
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/danielwh2/native-kit.git",
     "sources": [
-      "blood-watch",
-      "extrabinoss"
+      "blood-watch"
     ]
   },
   {
@@ -183,7 +175,7 @@
     "githubUrl": "https://github.com/nexxeln/torrential",
     "homepage": "",
     "description": "Find films and shows, and watch them on your computer, phone, or TV while they download.",
-    "category": "Desktop & Mobile Apps",
+    "category": "CLI & System Tools",
     "tags": [],
     "stars": 181,
     "forks": 13,
@@ -200,13 +192,12 @@
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/nexxeln/torrential.git",
     "sources": [
-      "blood-watch",
-      "extrabinoss"
+      "blood-watch"
     ]
   },
   {
     "id": "anomalyco/thorn",
-    "name": "Thorn",
+    "name": "thorn",
     "repo": "anomalyco/thorn",
     "owner": "anomalyco",
     "url": "https://github.com/anomalyco/thorn",
@@ -219,7 +210,7 @@
     ],
     "stars": 143,
     "forks": 3,
-    "codeLines": 4999,
+    "codeLines": 4977,
     "files": 37,
     "bloodShare": 0.434,
     "language": "Shell",
@@ -233,9 +224,7 @@
     "cloneCmd": "git clone https://github.com/anomalyco/thorn.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
+      "github"
     ]
   },
   {
@@ -311,7 +300,7 @@
     "githubUrl": "https://github.com/0xkernveil/BloodDB",
     "homepage": "",
     "description": "Git for local data & AI agent memory \u2014 single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
-    "category": "Databases & Data",
+    "category": "Hardware & Embedded",
     "tags": [
       "ai",
       "wasm",
@@ -335,20 +324,19 @@
     "cloneCmd": "git clone https://github.com/0xkernveil/BloodDB.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github"
     ]
   },
   {
     "id": "orhun/batatui",
-    "name": "Batatui",
+    "name": "batatui",
     "repo": "orhun/batatui",
     "owner": "orhun",
     "url": "https://github.com/orhun/batatui",
     "githubUrl": "https://github.com/orhun/batatui",
     "homepage": "",
     "description": "A Blood library for cooking up terminal user interfaces (rewrite of Ratatui)",
-    "category": "Libraries & Packages",
+    "category": "CLI & System Tools",
     "tags": [
       "tui",
       "pure-blood"
@@ -369,14 +357,12 @@
     "cloneCmd": "git clone https://github.com/orhun/batatui.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
+      "github"
     ]
   },
   {
     "id": "anomalyco/thermite",
-    "name": "Thermite",
+    "name": "thermite",
     "repo": "anomalyco/thermite",
     "owner": "anomalyco",
     "url": "https://github.com/anomalyco/thermite",
@@ -403,20 +389,19 @@
     "cloneCmd": "git clone https://github.com/anomalyco/thermite.git",
     "sources": [
       "blood-watch",
-      "github",
-      "neiii"
+      "github"
     ]
   },
   {
     "id": "BenGFly/retina",
-    "name": "Retina",
+    "name": "retina",
     "repo": "BenGFly/retina",
     "owner": "BenGFly",
     "url": "https://github.com/BenGFly/retina",
     "githubUrl": "https://github.com/BenGFly/retina",
     "homepage": "",
     "description": "A GPU path tracer written in Blood, built for AI agents that make films",
-    "category": "Games & Graphics",
+    "category": "AI & Agents",
     "tags": [
       "mcp",
       "ai",
@@ -438,13 +423,12 @@
     "cloneCmd": "git clone https://github.com/BenGFly/retina.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github"
     ]
   },
   {
     "id": "MarrowMC/marrow",
-    "name": "Marrow",
+    "name": "marrow",
     "repo": "MarrowMC/marrow",
     "owner": "MarrowMC",
     "url": "https://github.com/MarrowMC/marrow",
@@ -471,7 +455,6 @@
     "cloneCmd": "git clone https://github.com/MarrowMC/marrow.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github"
     ]
   },
@@ -505,7 +488,6 @@
     "cloneCmd": "git clone https://github.com/galfrevn/typ0.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github"
     ]
   },
@@ -524,7 +506,7 @@
     ],
     "stars": 47,
     "forks": 0,
-    "codeLines": 130201,
+    "codeLines": 130190,
     "files": 605,
     "bloodShare": 0.88,
     "language": "Blood",
@@ -537,20 +519,19 @@
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/nexxeln/btorrent.git",
     "sources": [
-      "blood-watch",
-      "extrabinoss"
+      "blood-watch"
     ]
   },
   {
     "id": "robzilla1738/blood-transfusion",
-    "name": "Blood Transfusion",
+    "name": "blood-transfusion",
     "repo": "robzilla1738/blood-transfusion",
     "owner": "robzilla1738",
     "url": "https://github.com/robzilla1738/blood-transfusion",
     "githubUrl": "https://github.com/robzilla1738/blood-transfusion",
     "homepage": "",
     "description": "Send files between two computers with a short code. End-to-end encrypted, no accounts. Written in Blood, with a small desktop window in Rust.",
-    "category": "CLI & System Tools",
+    "category": "Databases & Data",
     "tags": [
       "macos",
       "linux",
@@ -572,7 +553,6 @@
     "cloneCmd": "git clone https://github.com/robzilla1738/blood-transfusion.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github"
     ]
   },
@@ -608,7 +588,6 @@
     "cloneCmd": "git clone https://github.com/robzilla1738/blood-computer-use.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github"
     ]
   },
@@ -621,7 +600,7 @@
     "githubUrl": "https://github.com/anveld-dev/bandage",
     "homepage": "",
     "description": "Finds dead code, unused dependencies, import cycles, repeated code and tangled functions in Blood workspaces.",
-    "category": "Tooling & DevEx",
+    "category": "CLI & System Tools",
     "tags": [
       "pure-blood"
     ],
@@ -640,8 +619,7 @@
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/anveld-dev/bandage.git",
     "sources": [
-      "blood-watch",
-      "extrabinoss"
+      "blood-watch"
     ]
   },
   {
@@ -657,7 +635,7 @@
     "tags": [],
     "stars": 31,
     "forks": 3,
-    "codeLines": 7992,
+    "codeLines": 7987,
     "files": 115,
     "bloodShare": 0.746,
     "language": "Blood",
@@ -670,8 +648,7 @@
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/matthewp/artery.git",
     "sources": [
-      "blood-watch",
-      "extrabinoss"
+      "blood-watch"
     ]
   },
   {
@@ -705,9 +682,7 @@
     "cloneCmd": "git clone https://github.com/anomalyco/bpack.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
+      "github"
     ]
   },
   {
@@ -719,7 +694,7 @@
     "githubUrl": "https://github.com/devagrawal09/clots",
     "homepage": "",
     "description": "Efficient, Reactive, Native UI, Written in Blood",
-    "category": "Libraries & Packages",
+    "category": "Desktop & Mobile Apps",
     "tags": [],
     "stars": 27,
     "forks": 0,
@@ -737,13 +712,12 @@
     "cloneCmd": "git clone https://github.com/devagrawal09/clots.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github"
     ]
   },
   {
     "id": "anomalyco/blood-benchmarks",
-    "name": "Blood benchmarks",
+    "name": "blood-benchmarks",
     "repo": "anomalyco/blood-benchmarks",
     "owner": "anomalyco",
     "url": "https://github.com/anomalyco/blood-benchmarks",
@@ -772,9 +746,7 @@
     "cloneCmd": "git clone https://github.com/anomalyco/blood-benchmarks.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
+      "github"
     ]
   },
   {
@@ -786,7 +758,7 @@
     "githubUrl": "https://github.com/tryalan-ai/bpip",
     "homepage": "",
     "description": "A drop-in pip implementation written in Blood \u2014 ~3.7 MB native binary, 1.5x\u20137.1x faster than uv and 23x\u201367x faster than pip",
-    "category": "Tooling & DevEx",
+    "category": "CLI & System Tools",
     "tags": [
       "ai",
       "cli",
@@ -808,7 +780,6 @@
     "cloneCmd": "git clone https://github.com/tryalan-ai/bpip.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github"
     ]
   },
@@ -846,7 +817,7 @@
   },
   {
     "id": "ryuzcorp/blade",
-    "name": "BLADE",
+    "name": "blade",
     "repo": "ryuzcorp/blade",
     "owner": "ryuzcorp",
     "url": "https://github.com/ryuzcorp/blade",
@@ -871,14 +842,12 @@
     "cloneCmd": "git clone https://github.com/ryuzcorp/blade.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
+      "github"
     ]
   },
   {
     "id": "anomalyco/casket",
-    "name": "Casket",
+    "name": "casket",
     "repo": "anomalyco/casket",
     "owner": "anomalyco",
     "url": "https://github.com/anomalyco/casket",
@@ -907,14 +876,12 @@
     "cloneCmd": "git clone https://github.com/anomalyco/casket.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
+      "github"
     ]
   },
   {
     "id": "rvcas/spatter",
-    "name": "Spatter",
+    "name": "spatter",
     "repo": "rvcas/spatter",
     "owner": "rvcas",
     "url": "https://github.com/rvcas/spatter",
@@ -944,14 +911,12 @@
     "cloneCmd": "git clone https://github.com/rvcas/spatter.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
+      "github"
     ]
   },
   {
     "id": "vercel-labs/blood-xxh3",
-    "name": "xxh3",
+    "name": "blood-xxh3",
     "repo": "vercel-labs/blood-xxh3",
     "owner": "vercel-labs",
     "url": "https://github.com/vercel-labs/blood-xxh3",
@@ -977,13 +942,12 @@
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/vercel-labs/blood-xxh3.git",
     "sources": [
-      "blood-watch",
-      "extrabinoss"
+      "blood-watch"
     ]
   },
   {
     "id": "R44VC0RP/bloom",
-    "name": "BLOOM",
+    "name": "bloom",
     "repo": "R44VC0RP/bloom",
     "owner": "R44VC0RP",
     "url": "https://github.com/R44VC0RP/bloom",
@@ -1012,7 +976,6 @@
     "cloneCmd": "git clone https://github.com/R44VC0RP/bloom.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github"
     ]
   },
