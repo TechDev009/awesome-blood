@@ -14,15 +14,15 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 13202,
-    "forks": 500,
+    "stars": 13513,
+    "forks": 518,
     "codeLines": 3612463,
     "files": 6119,
     "bloodShare": 0.959,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-12T01:26:58Z",
-    "pushedAt": "2026-12-26T17:39:29Z",
+    "pushedAt": "2026-12-26T21:45:27Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -49,8 +49,8 @@
       "macos",
       "pure-blood"
     ],
-    "stars": 384,
-    "forks": 32,
+    "stars": 390,
+    "forks": 33,
     "codeLines": 4213,
     "files": 15,
     "bloodShare": 0.855,
@@ -84,8 +84,8 @@
       "mobile",
       "cli"
     ],
-    "stars": 342,
-    "forks": 37,
+    "stars": 358,
+    "forks": 43,
     "codeLines": 6099,
     "files": 59,
     "bloodShare": 0.56,
@@ -121,7 +121,7 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 315,
+    "stars": 316,
     "forks": 26,
     "codeLines": 157870,
     "files": 516,
@@ -303,6 +303,43 @@
     ]
   },
   {
+    "id": "0xkernveil/BloodDB",
+    "name": "BloodDB",
+    "repo": "0xkernveil/BloodDB",
+    "owner": "0xkernveil",
+    "url": "https://github.com/0xkernveil/BloodDB",
+    "githubUrl": "https://github.com/0xkernveil/BloodDB",
+    "homepage": "",
+    "description": "Git for local data & AI agent memory \u2014 single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
+    "category": "Databases & Data",
+    "tags": [
+      "ai",
+      "wasm",
+      "cli",
+      "git",
+      "vector-search"
+    ],
+    "stars": 96,
+    "forks": 6,
+    "codeLines": 5206,
+    "files": 48,
+    "bloodShare": 0.375,
+    "language": "Python",
+    "license": "MIT",
+    "createdAt": "2026-12-23T07:23:52Z",
+    "pushedAt": "2026-12-26T09:33:05Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/0xkernveil/BloodDB.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss",
+      "github"
+    ]
+  },
+  {
     "id": "orhun/batatui",
     "name": "Batatui",
     "repo": "orhun/batatui",
@@ -338,43 +375,6 @@
     ]
   },
   {
-    "id": "0xkernveil/BloodDB",
-    "name": "BloodDB",
-    "repo": "0xkernveil/BloodDB",
-    "owner": "0xkernveil",
-    "url": "https://github.com/0xkernveil/BloodDB",
-    "githubUrl": "https://github.com/0xkernveil/BloodDB",
-    "homepage": "",
-    "description": "Git for local data & AI agent memory \u2014 single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
-    "category": "Databases & Data",
-    "tags": [
-      "ai",
-      "wasm",
-      "cli",
-      "git",
-      "vector-search"
-    ],
-    "stars": 93,
-    "forks": 6,
-    "codeLines": 5206,
-    "files": 48,
-    "bloodShare": 0.375,
-    "language": "Python",
-    "license": "MIT",
-    "createdAt": "2026-12-23T07:23:52Z",
-    "pushedAt": "2026-12-26T09:33:05Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/0xkernveil/BloodDB.git",
-    "sources": [
-      "blood-watch",
-      "extrabinoss",
-      "github"
-    ]
-  },
-  {
     "id": "anomalyco/thermite",
     "name": "Thermite",
     "repo": "anomalyco/thermite",
@@ -387,7 +387,7 @@
     "tags": [
       "official"
     ],
-    "stars": 67,
+    "stars": 68,
     "forks": 4,
     "codeLines": 120517,
     "files": 212,
@@ -405,6 +405,41 @@
       "blood-watch",
       "github",
       "neiii"
+    ]
+  },
+  {
+    "id": "BenGFly/retina",
+    "name": "Retina",
+    "repo": "BenGFly/retina",
+    "owner": "BenGFly",
+    "url": "https://github.com/BenGFly/retina",
+    "githubUrl": "https://github.com/BenGFly/retina",
+    "homepage": "",
+    "description": "A GPU path tracer written in Blood, built for AI agents that make films",
+    "category": "Games & Graphics",
+    "tags": [
+      "mcp",
+      "ai",
+      "gpu"
+    ],
+    "stars": 66,
+    "forks": 5,
+    "codeLines": 18375,
+    "files": 120,
+    "bloodShare": 0.769,
+    "language": "Blood",
+    "license": "MIT",
+    "createdAt": "2026-12-23T20:25:48Z",
+    "pushedAt": "2026-12-25T23:35:34Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/BenGFly/retina.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss",
+      "github"
     ]
   },
   {
@@ -428,47 +463,12 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-22T03:17:36Z",
-    "pushedAt": "2026-12-26T17:38:58Z",
+    "pushedAt": "2026-12-26T21:41:26Z",
     "official": false,
     "featured": true,
     "curated": true,
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/MarrowMC/marrow.git",
-    "sources": [
-      "blood-watch",
-      "extrabinoss",
-      "github"
-    ]
-  },
-  {
-    "id": "BenGFly/retina",
-    "name": "Retina",
-    "repo": "BenGFly/retina",
-    "owner": "BenGFly",
-    "url": "https://github.com/BenGFly/retina",
-    "githubUrl": "https://github.com/BenGFly/retina",
-    "homepage": "",
-    "description": "A GPU path tracer written in Blood, built for AI agents that make films",
-    "category": "Games & Graphics",
-    "tags": [
-      "mcp",
-      "ai",
-      "gpu"
-    ],
-    "stars": 65,
-    "forks": 5,
-    "codeLines": 18375,
-    "files": 120,
-    "bloodShare": 0.769,
-    "language": "Blood",
-    "license": "MIT",
-    "createdAt": "2026-12-23T20:25:48Z",
-    "pushedAt": "2026-12-25T23:35:34Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/BenGFly/retina.git",
     "sources": [
       "blood-watch",
       "extrabinoss",
@@ -489,7 +489,7 @@
       "ai",
       "cli"
     ],
-    "stars": 50,
+    "stars": 52,
     "forks": 5,
     "codeLines": 32114,
     "files": 84,
@@ -497,7 +497,7 @@
     "language": "Blood",
     "license": "Apache-2.0",
     "createdAt": "2026-12-23T17:56:46Z",
-    "pushedAt": "2026-12-26T17:05:47Z",
+    "pushedAt": "2026-12-26T21:36:41Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -556,7 +556,7 @@
       "linux",
       "cli"
     ],
-    "stars": 45,
+    "stars": 47,
     "forks": 5,
     "codeLines": 4476,
     "files": 34,
@@ -792,7 +792,7 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 22,
+    "stars": 24,
     "forks": 3,
     "codeLines": 18643,
     "files": 26,
@@ -809,6 +809,38 @@
     "sources": [
       "blood-watch",
       "extrabinoss",
+      "github"
+    ]
+  },
+  {
+    "id": "anomalyco/blood-watch",
+    "name": "blood-watch",
+    "repo": "anomalyco/blood-watch",
+    "owner": "anomalyco",
+    "url": "https://github.com/anomalyco/blood-watch",
+    "githubUrl": "https://github.com/anomalyco/blood-watch",
+    "homepage": "https://blood-watch.kit-langton.workers.dev",
+    "description": "Track public Blood repositories on GitHub. Written in Blood.",
+    "category": "Official & Core",
+    "tags": [
+      "official",
+      "git"
+    ],
+    "stars": 21,
+    "forks": 0,
+    "codeLines": 0,
+    "files": 0,
+    "bloodShare": 0.0,
+    "language": "CSS",
+    "license": "MIT",
+    "createdAt": "2026-12-24T23:14:44Z",
+    "pushedAt": "2026-12-26T12:18:21Z",
+    "official": true,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/anomalyco/blood-watch.git",
+    "sources": [
       "github"
     ]
   },
@@ -831,7 +863,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "createdAt": "2026-12-23T10:44:31Z",
-    "pushedAt": "2026-12-26T17:35:55Z",
+    "pushedAt": "2026-12-26T21:29:47Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -842,38 +874,6 @@
       "extrabinoss",
       "github",
       "neiii"
-    ]
-  },
-  {
-    "id": "anomalyco/blood-watch",
-    "name": "blood-watch",
-    "repo": "anomalyco/blood-watch",
-    "owner": "anomalyco",
-    "url": "https://github.com/anomalyco/blood-watch",
-    "githubUrl": "https://github.com/anomalyco/blood-watch",
-    "homepage": "https://blood-watch.kit-langton.workers.dev",
-    "description": "Track public Blood repositories on GitHub. Written in Blood.",
-    "category": "Official & Core",
-    "tags": [
-      "official",
-      "git"
-    ],
-    "stars": 18,
-    "forks": 0,
-    "codeLines": 0,
-    "files": 0,
-    "bloodShare": 0.0,
-    "language": "CSS",
-    "license": "MIT",
-    "createdAt": "2026-12-24T23:14:44Z",
-    "pushedAt": "2026-12-26T12:18:21Z",
-    "official": true,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/anomalyco/blood-watch.git",
-    "sources": [
-      "github"
     ]
   },
   {
