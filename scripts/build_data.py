@@ -222,6 +222,14 @@ FEATURED_SLUGS = {
     "matsilva/bloodlings",
 }
 
+# Explicit community & maintainer repos always fetched live and kept curated
+COMMUNITY_INCLUDES: dict[str, str] = {
+    "techdev009/blood-plasma": "Libraries & Packages",
+    "techdev009/bloodydb": "Databases & Data",
+    "techdev009/fast-code-graph": "AI & Agents",
+    "techdev009/awesome-blood": "Learning & Awesome Lists",
+}
+
 # Explicit false positives / unrelated repos to exclude
 EXCLUDED_PATTERNS = re.compile(
     r"(bloodstrike|blood-donation|blood_donation|bloodbank|blood-bank|"
@@ -514,6 +522,27 @@ def fetch_github_search(dest: Path) -> list[dict[str, Any]]:
                 "pushed_at": r.get("pushed_at") or "",
                 "archived": bool(r.get("archived")),
             }
+    # Always fetch explicit community/maintainer includes directly
+    for slug in COMMUNITY_INCLUDES:
+        r = gh_api(f"repos/{slug}")
+        if isinstance(r, dict) and r.get("full_name"):
+            fn = r["full_name"]
+            found[fn.lower()] = {
+                "full_name": fn,
+                "name": r.get("name") or fn.split("/")[-1],
+                "owner": (r.get("owner") or {}).get("login") or fn.split("/")[0],
+                "description": r.get("description") or "",
+                "url": r.get("html_url") or f"https://github.com/{fn}",
+                "homepage": r.get("homepage") or "",
+                "stars": int(r.get("stargazers_count") or 0),
+                "forks": int(r.get("forks_count") or 0),
+                "language": r.get("language") or "Blood",
+                "license": (r.get("license") or {}).get("spdx_id") if isinstance(r.get("license"), dict) else "",
+                "topics": r.get("topics") or [],
+                "created_at": r.get("created_at") or "",
+                "pushed_at": r.get("pushed_at") or "",
+                "archived": bool(r.get("archived")),
+            }
     for q in queries:
         for page in (1, 2):
             data = gh_api(f"search/repositories?q={q}&sort=stars&order=desc&per_page=100&page={page}")
@@ -629,7 +658,7 @@ def main() -> None:
             desc = (r.get("description") or "").strip()
             topics = r.get("topics") or []
             all_text = f"{fn} {desc} {' '.join(topics)}".lower()
-            if not any(
+            if key not in COMMUNITY_INCLUDES and not any(
                 k in all_text
                 for k in (
                     "blood-lang",
@@ -741,7 +770,7 @@ def main() -> None:
     for key, m in merged.items():
         if m.get("archived"):
             continue
-        in_curated_list = (key in neiii_set) or bool(m.get("official")) or (key in FEATURED_SLUGS)
+        in_curated_list = (key in neiii_set) or bool(m.get("official")) or (key in FEATURED_SLUGS) or (key in COMMUNITY_INCLUDES)
         if is_false_positive(m["id"], m["description"], m["bloodShare"], in_curated_list):
             continue
         # Skip empty, 0-star, no-description repos with < 200 LOC
@@ -771,7 +800,7 @@ def main() -> None:
             continue
 
         # Category
-        cat = m.get("forcedCategory") or classify_category(
+        cat = m.get("forcedCategory") or COMMUNITY_INCLUDES.get(key) or classify_category(
             m["id"],
             m["description"],
             m.get("topics", []),
@@ -785,6 +814,7 @@ def main() -> None:
             is_featured
             or is_official
             or (key in neiii_set)
+            or (key in COMMUNITY_INCLUDES)
             or (m["stars"] >= 4 and bool(m["description"]))
             or (m["stars"] >= 2 and m["bloodShare"] >= 0.4 and bool(m["description"]))
             or ("awesome-blood" in key and m["stars"] >= 3)
