@@ -228,7 +228,47 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "techdev009/bloodydb": "Databases & Data",
     "techdev009/fast-code-graph": "AI & Agents",
     "techdev009/awesome-blood": "Learning & Awesome Lists",
+    # Community submissions (#1-#9)
+    "qromadigital/sculptis": "Games & Graphics",
+    "yuseferi/blood-contrib": "Libraries & Packages",
+    "yuseferi/blood-actionlint": "Tooling & DevEx",
+    "yuseferi/blood-apidiff": "Tooling & DevEx",
+    "yuseferi/blood-compat": "Tooling & DevEx",
+    "yuseferi/blood-hadolint": "Tooling & DevEx",
+    "yuseferi/blood-load": "CLI & System Tools",
+    "yuseferi/blood-lychee": "CLI & System Tools",
+    "yuseferi/blood-repocheck": "Tooling & DevEx",
+    "yuseferi/blood-watchexec": "CLI & System Tools",
+    "tethor/artery": "Desktop & Mobile Apps",
+    "vhailors/blood-projects": "Learning & Awesome Lists",
+    "aoprisan/ccsync": "CLI & System Tools",
 }
+
+DESCRIPTION_OVERRIDES: dict[str, str] = {
+    "aoprisan/ccsync": "Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI. Blood port in /blood.",
+}
+
+EXTERNAL_EXTRAS: list[dict[str, Any]] = [
+    {
+        "id": "gitlab/AhmedWael216/blooddoc",
+        "name": "blooddoc",
+        "owner": "AhmedWael216",
+        "repo": "AhmedWael216/blooddoc",
+        "url": "https://gitlab.com/AhmedWael216/blooddoc",
+        "githubUrl": "https://gitlab.com/AhmedWael216/blooddoc",
+        "homepage": "https://ahmedwael216.gitlab.io/blooddoc/index.html",
+        "description": "A fast website documentation builder written in Blood.",
+        "category": "Tooling & DevEx",
+        "tags": ["cli", "docs", "gitlab"],
+        "official": False,
+        "featured": False,
+        "curated": True,
+        "bloodShare": 1.0,
+        "language": "Blood",
+        "license": "",
+        "cloneCmd": "git clone https://gitlab.com/AhmedWael216/blooddoc.git",
+    },
+]
 
 # Explicit false positives / unrelated repos to exclude
 EXCLUDED_PATTERNS = re.compile(
@@ -765,12 +805,43 @@ def main() -> None:
                 "installCmd": extra.get("installCmd") or "",
             }
 
+    # Add explicit non-GitHub community repos (e.g., GitLab)
+    for extra in EXTERNAL_EXTRAS:
+        key = extra["id"].lower()
+        merged[key] = {
+            "id": extra["id"],
+            "name": extra["name"],
+            "owner": extra["owner"],
+            "repo": extra["repo"],
+            "url": extra["url"],
+            "githubUrl": extra["githubUrl"],
+            "homepage": extra.get("homepage") or "",
+            "description": extra["description"],
+            "stars": int(extra.get("stars") or 0),
+            "forks": int(extra.get("forks") or 0),
+            "codeLines": int(extra.get("codeLines") or 0),
+            "files": int(extra.get("files") or 0),
+            "bloodShare": float(extra.get("bloodShare") or 0.0),
+            "otherLanguage": extra.get("language") or "Blood",
+            "license": extra.get("license") or "",
+            "createdAt": extra.get("createdAt") or "",
+            "pushedAt": extra.get("pushedAt") or "",
+            "archived": False,
+            "group": "community",
+            "topics": extra.get("tags") or [],
+            "sources": ["community"],
+            "official": False,
+            "curated": bool(extra.get("curated", True)),
+            "forcedCategory": extra["category"],
+            "cloneCmd": extra.get("cloneCmd") or "",
+        }
+
     # Finalize, filter, classify
     final_items: list[dict[str, Any]] = []
     for key, m in merged.items():
         if m.get("archived"):
             continue
-        in_curated_list = (key in neiii_set) or bool(m.get("official")) or (key in FEATURED_SLUGS) or (key in COMMUNITY_INCLUDES)
+        in_curated_list = (key in neiii_set) or bool(m.get("official")) or bool(m.get("curated")) or (key in FEATURED_SLUGS) or (key in COMMUNITY_INCLUDES)
         if is_false_positive(m["id"], m["description"], m["bloodShare"], in_curated_list):
             continue
         # Skip empty, 0-star, no-description repos with < 200 LOC
@@ -813,6 +884,7 @@ def main() -> None:
         is_curated = (
             is_featured
             or is_official
+            or bool(m.get("curated"))
             or (key in neiii_set)
             or (key in COMMUNITY_INCLUDES)
             or (m["stars"] >= 4 and bool(m["description"]))
@@ -825,7 +897,8 @@ def main() -> None:
         )
 
         # Clean description (strip trailing markdown clutter if any)
-        desc = re.sub(r"\s+", " ", m["description"]).strip()
+        raw_desc = DESCRIPTION_OVERRIDES.get(key) or m["description"]
+        desc = re.sub(r"\s+", " ", raw_desc).strip()
         if len(desc) > 220:
             desc = desc[:217].rstrip() + "..."
 
@@ -853,7 +926,7 @@ def main() -> None:
             "featured": is_featured,
             "curated": is_curated,
             "installCmd": m.get("installCmd") or "",
-            "cloneCmd": f"git clone https://github.com/{m['repo']}.git",
+            "cloneCmd": m.get("cloneCmd") or f"git clone https://github.com/{m['repo']}.git",
             "sources": sorted(set(m["sources"])),
         }
         final_items.append(item)
