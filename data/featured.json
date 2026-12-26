@@ -14,15 +14,15 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 12184,
-    "forks": 447,
+    "stars": 13202,
+    "forks": 500,
     "codeLines": 3612463,
     "files": 6119,
     "bloodShare": 0.959,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-12T01:26:58Z",
-    "pushedAt": "2026-12-26T06:53:19Z",
+    "pushedAt": "2026-12-26T17:39:29Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -49,8 +49,8 @@
       "macos",
       "pure-blood"
     ],
-    "stars": 374,
-    "forks": 30,
+    "stars": 384,
+    "forks": 32,
     "codeLines": 4213,
     "files": 15,
     "bloodShare": 0.855,
@@ -70,6 +70,42 @@
     ]
   },
   {
+    "id": "erkamyaman/blood-native",
+    "name": "Blood Native",
+    "repo": "erkamyaman/blood-native",
+    "owner": "erkamyaman",
+    "url": "https://github.com/erkamyaman/blood-native",
+    "githubUrl": "https://github.com/erkamyaman/blood-native",
+    "homepage": "",
+    "description": "Build native iOS and Android apps in Blood with Expo. Up to 13\u00d7 faster than React Native.",
+    "category": "Libraries & Packages",
+    "tags": [
+      "wasm",
+      "mobile",
+      "cli"
+    ],
+    "stars": 342,
+    "forks": 37,
+    "codeLines": 6099,
+    "files": 59,
+    "bloodShare": 0.56,
+    "language": "Blood",
+    "license": "MIT",
+    "createdAt": "2026-12-24T00:31:03Z",
+    "pushedAt": "2026-12-26T17:12:21Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/erkamyaman/blood-native.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss",
+      "github",
+      "neiii"
+    ]
+  },
+  {
     "id": "anomalyco/crypt",
     "name": "Crypt",
     "repo": "anomalyco/crypt",
@@ -85,7 +121,7 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 311,
+    "stars": 315,
     "forks": 26,
     "codeLines": 157870,
     "files": 516,
@@ -93,48 +129,12 @@
     "language": "Blood",
     "license": "",
     "createdAt": "2026-11-29T18:07:38Z",
-    "pushedAt": "2026-12-24T07:35:31Z",
+    "pushedAt": "2026-12-26T14:57:52Z",
     "official": true,
     "featured": true,
     "curated": true,
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/anomalyco/crypt.git",
-    "sources": [
-      "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
-    ]
-  },
-  {
-    "id": "erkamyaman/blood-native",
-    "name": "Blood Native",
-    "repo": "erkamyaman/blood-native",
-    "owner": "erkamyaman",
-    "url": "https://github.com/erkamyaman/blood-native",
-    "githubUrl": "https://github.com/erkamyaman/blood-native",
-    "homepage": "",
-    "description": "Build native iOS and Android apps in Blood with Expo. Up to 13\u00d7 faster than React Native.",
-    "category": "Libraries & Packages",
-    "tags": [
-      "wasm",
-      "mobile",
-      "cli"
-    ],
-    "stars": 303,
-    "forks": 35,
-    "codeLines": 6099,
-    "files": 59,
-    "bloodShare": 0.56,
-    "language": "Blood",
-    "license": "MIT",
-    "createdAt": "2026-12-24T00:31:03Z",
-    "pushedAt": "2026-12-25T18:48:48Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/erkamyaman/blood-native.git",
     "sources": [
       "blood-watch",
       "extrabinoss",
@@ -217,7 +217,7 @@
     "tags": [
       "official"
     ],
-    "stars": 140,
+    "stars": 143,
     "forks": 3,
     "codeLines": 4999,
     "files": 37,
@@ -225,7 +225,7 @@
     "language": "Shell",
     "license": "",
     "createdAt": "2026-12-15T03:20:27Z",
-    "pushedAt": "2026-12-26T06:18:42Z",
+    "pushedAt": "2026-12-26T11:50:46Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -283,7 +283,7 @@
       "ai",
       "pure-blood"
     ],
-    "stars": 112,
+    "stars": 116,
     "forks": 13,
     "codeLines": 943,
     "files": 3,
@@ -316,7 +316,7 @@
       "tui",
       "pure-blood"
     ],
-    "stars": 90,
+    "stars": 93,
     "forks": 5,
     "codeLines": 6563,
     "files": 39,
@@ -354,7 +354,7 @@
       "git",
       "vector-search"
     ],
-    "stars": 87,
+    "stars": 93,
     "forks": 6,
     "codeLines": 5206,
     "files": 48,
@@ -362,7 +362,7 @@
     "language": "Python",
     "license": "MIT",
     "createdAt": "2026-12-23T07:23:52Z",
-    "pushedAt": "2026-12-25T15:24:06Z",
+    "pushedAt": "2026-12-26T09:33:05Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -387,7 +387,7 @@
     "tags": [
       "official"
     ],
-    "stars": 65,
+    "stars": 67,
     "forks": 4,
     "codeLines": 120517,
     "files": 212,
@@ -395,7 +395,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-13T00:15:33Z",
-    "pushedAt": "2026-12-23T21:02:08Z",
+    "pushedAt": "2026-12-26T11:50:56Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -420,15 +420,15 @@
     "tags": [
       "macos"
     ],
-    "stars": 63,
-    "forks": 14,
+    "stars": 65,
+    "forks": 15,
     "codeLines": 728590,
     "files": 746,
     "bloodShare": 0.745,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-22T03:17:36Z",
-    "pushedAt": "2026-12-26T06:48:06Z",
+    "pushedAt": "2026-12-26T17:38:58Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -455,7 +455,7 @@
       "ai",
       "gpu"
     ],
-    "stars": 61,
+    "stars": 65,
     "forks": 5,
     "codeLines": 18375,
     "files": 120,
@@ -489,7 +489,7 @@
       "ai",
       "cli"
     ],
-    "stars": 48,
+    "stars": 50,
     "forks": 5,
     "codeLines": 32114,
     "files": 84,
@@ -497,7 +497,7 @@
     "language": "Blood",
     "license": "Apache-2.0",
     "createdAt": "2026-12-23T17:56:46Z",
-    "pushedAt": "2026-12-24T22:55:43Z",
+    "pushedAt": "2026-12-26T17:05:47Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -556,8 +556,8 @@
       "linux",
       "cli"
     ],
-    "stars": 40,
-    "forks": 4,
+    "stars": 45,
+    "forks": 5,
     "codeLines": 4476,
     "files": 34,
     "bloodShare": 0.819,
@@ -624,7 +624,7 @@
       "macos",
       "cli"
     ],
-    "stars": 37,
+    "stars": 38,
     "forks": 3,
     "codeLines": 2562,
     "files": 29,
@@ -675,6 +675,42 @@
     ]
   },
   {
+    "id": "anomalyco/bpack",
+    "name": "bpack",
+    "repo": "anomalyco/bpack",
+    "owner": "anomalyco",
+    "url": "https://github.com/anomalyco/bpack",
+    "githubUrl": "https://github.com/anomalyco/bpack",
+    "homepage": "",
+    "description": "Build Linux OCI images from Dockerfiles in Blood, without Docker, BuildKit or a daemon.",
+    "category": "CLI & System Tools",
+    "tags": [
+      "official",
+      "linux",
+      "containers"
+    ],
+    "stars": 28,
+    "forks": 1,
+    "codeLines": 4136,
+    "files": 43,
+    "bloodShare": 0.707,
+    "language": "Blood",
+    "license": "MIT",
+    "createdAt": "2026-12-16T06:45:33Z",
+    "pushedAt": "2026-12-23T15:57:30Z",
+    "official": true,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/anomalyco/bpack.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss",
+      "github",
+      "neiii"
+    ]
+  },
+  {
     "id": "devagrawal09/clots",
     "name": "clots",
     "repo": "devagrawal09/clots",
@@ -706,42 +742,6 @@
     ]
   },
   {
-    "id": "anomalyco/bpack",
-    "name": "bpack",
-    "repo": "anomalyco/bpack",
-    "owner": "anomalyco",
-    "url": "https://github.com/anomalyco/bpack",
-    "githubUrl": "https://github.com/anomalyco/bpack",
-    "homepage": "",
-    "description": "Build Linux OCI images from Dockerfiles in Blood, without Docker, BuildKit or a daemon.",
-    "category": "CLI & System Tools",
-    "tags": [
-      "official",
-      "linux",
-      "containers"
-    ],
-    "stars": 27,
-    "forks": 0,
-    "codeLines": 4136,
-    "files": 43,
-    "bloodShare": 0.707,
-    "language": "Blood",
-    "license": "MIT",
-    "createdAt": "2026-12-16T06:45:33Z",
-    "pushedAt": "2026-12-23T15:57:30Z",
-    "official": true,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/anomalyco/bpack.git",
-    "sources": [
-      "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
-    ]
-  },
-  {
     "id": "anomalyco/blood-benchmarks",
     "name": "Blood benchmarks",
     "repo": "anomalyco/blood-benchmarks",
@@ -756,7 +756,7 @@
       "ai",
       "zero-unsafe"
     ],
-    "stars": 23,
+    "stars": 24,
     "forks": 2,
     "codeLines": 53096,
     "files": 162,
@@ -792,7 +792,7 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 21,
+    "stars": 22,
     "forks": 3,
     "codeLines": 18643,
     "files": 26,
@@ -823,7 +823,7 @@
     "description": "Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood",
     "category": "Web & Servers",
     "tags": [],
-    "stars": 19,
+    "stars": 20,
     "forks": 1,
     "codeLines": 21454,
     "files": 107,
@@ -831,7 +831,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "createdAt": "2026-12-23T10:44:31Z",
-    "pushedAt": "2026-12-26T05:39:53Z",
+    "pushedAt": "2026-12-26T17:35:55Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -842,6 +842,38 @@
       "extrabinoss",
       "github",
       "neiii"
+    ]
+  },
+  {
+    "id": "anomalyco/blood-watch",
+    "name": "blood-watch",
+    "repo": "anomalyco/blood-watch",
+    "owner": "anomalyco",
+    "url": "https://github.com/anomalyco/blood-watch",
+    "githubUrl": "https://github.com/anomalyco/blood-watch",
+    "homepage": "https://blood-watch.kit-langton.workers.dev",
+    "description": "Track public Blood repositories on GitHub. Written in Blood.",
+    "category": "Official & Core",
+    "tags": [
+      "official",
+      "git"
+    ],
+    "stars": 18,
+    "forks": 0,
+    "codeLines": 0,
+    "files": 0,
+    "bloodShare": 0.0,
+    "language": "CSS",
+    "license": "MIT",
+    "createdAt": "2026-12-24T23:14:44Z",
+    "pushedAt": "2026-12-26T12:18:21Z",
+    "official": true,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/anomalyco/blood-watch.git",
+    "sources": [
+      "github"
     ]
   },
   {
@@ -859,7 +891,7 @@
       "macos",
       "linux"
     ],
-    "stars": 13,
+    "stars": 14,
     "forks": 0,
     "codeLines": 1607,
     "files": 18,
@@ -867,7 +899,7 @@
     "language": "Blood",
     "license": "",
     "createdAt": "2026-12-14T23:17:08Z",
-    "pushedAt": "2026-12-22T02:34:30Z",
+    "pushedAt": "2026-12-26T14:21:39Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -915,38 +947,6 @@
       "extrabinoss",
       "github",
       "neiii"
-    ]
-  },
-  {
-    "id": "anomalyco/blood-watch",
-    "name": "blood-watch",
-    "repo": "anomalyco/blood-watch",
-    "owner": "anomalyco",
-    "url": "https://github.com/anomalyco/blood-watch",
-    "githubUrl": "https://github.com/anomalyco/blood-watch",
-    "homepage": "https://blood-watch.kit-langton.workers.dev",
-    "description": "Track public Blood repositories on GitHub. Written in Blood.",
-    "category": "Official & Core",
-    "tags": [
-      "official",
-      "git"
-    ],
-    "stars": 12,
-    "forks": 0,
-    "codeLines": 0,
-    "files": 0,
-    "bloodShare": 0.0,
-    "language": "CSS",
-    "license": "MIT",
-    "createdAt": "2026-12-24T23:14:44Z",
-    "pushedAt": "2026-12-26T01:09:36Z",
-    "official": true,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/anomalyco/blood-watch.git",
-    "sources": [
-      "github"
     ]
   },
   {
