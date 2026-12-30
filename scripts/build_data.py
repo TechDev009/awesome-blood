@@ -249,6 +249,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "undetectedlabs/blood-browser-stealth": "Web & Servers",
     "zul-qarnain/blood-instructor": "AI & Agents",
     "z99we/bloodkit": "Tooling & DevEx",
+    "levi1queda/blood-wayland": "Libraries & Packages",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
