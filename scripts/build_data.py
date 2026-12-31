@@ -249,6 +249,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "undetectedlabs/blood-browser-stealth": "Web & Servers",
     "zul-qarnain/blood-instructor": "AI & Agents",
     "z99we/bloodkit": "Tooling & DevEx",
+    "culpritsql/blood-mssql": "Libraries & Packages",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
