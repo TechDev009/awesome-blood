@@ -381,6 +381,7 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 - **[blooddoc](https://gitlab.com/AhmedWael216/blooddoc)** — A fast website documentation builder written in Blood.
 - **[homebrew-tap](https://github.com/anomalyco/homebrew-tap)** `official` — Official Homebrew formulae for each Blood CLI tool, plus blood-tools to install all five at once.
 
+- **[BloodSugar](https://github.com/z99wE/BloodSugar)** — Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.
 ## Learning & Awesome Lists
 
 - **[awesome-blood](https://github.com/hashgraph-online/awesome-blood)** — The best Blood packages, libraries, tools, apps, and examples. A curated awesome list for Anomaly's Blood programming language (blood-lang), with listed projects scanned nightly by the HOL Blood Scanner and HOL Blood... · ★ 408 · `5.1k LOC`
