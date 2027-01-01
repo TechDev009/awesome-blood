@@ -251,6 +251,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "z99we/bloodkit": "Tooling & DevEx",
     "blood-labs/blood-dav": "Web & Servers",
     "levi1queda/blood-wayland": "Libraries & Packages",
+    "saie12/blood-embedded": "Hardware & Embedded",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
