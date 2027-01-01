@@ -264,6 +264,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "wes/bloodbank": "Tooling & DevEx",
     "hu553in/garrote": "CLI & System Tools",
     "abaans/hemoglyph": "Games & Graphics",
+    "abaans/liquid-blood": "Games & Graphics",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
