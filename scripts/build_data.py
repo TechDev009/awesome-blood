@@ -265,6 +265,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "hu553in/garrote": "CLI & System Tools",
     "abaans/hemoglyph": "Games & Graphics",
     "abaans/liquid-blood": "Games & Graphics",
+    "gernot-ohner/simpulse": "Libraries & Packages",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
