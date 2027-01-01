@@ -253,6 +253,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "levi1queda/blood-wayland": "Libraries & Packages",
     "saie12/blood-embedded": "Hardware & Embedded",
     "codeceptjs/bloodcept": "Tooling & DevEx",
+    "duketopceo/bleed-git": "CLI & System Tools",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
