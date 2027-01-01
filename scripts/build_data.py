@@ -268,10 +268,12 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "abaans/liquid-blood": "Games & Graphics",
     "gernot-ohner/simpulse": "Libraries & Packages",
     "gilbertsahumada/pib": "AI & Agents",
+    "madewithblood/gpuvista-oss": "Web & Servers",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
     "aoprisan/ccsync": "Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI. Blood port in /blood.",
+    "madewithblood/gpuvista-oss": "Self-hosted GPU cloud price and availability tracker with a web dashboard, read-only API, and PostgreSQL history.",
 }
 
 EXTERNAL_EXTRAS: list[dict[str, Any]] = [
