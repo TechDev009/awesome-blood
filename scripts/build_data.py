@@ -261,6 +261,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "kriai/drip": "Desktop & Mobile Apps",
     "wazirrohiman/bloodwings-core": "Games & Graphics",
     "lazy9sascha/contract-as-a-code": "Tooling & DevEx",
+    "wes/bloodbank": "Tooling & DevEx",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
