@@ -266,6 +266,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "abaans/hemoglyph": "Games & Graphics",
     "abaans/liquid-blood": "Games & Graphics",
     "gernot-ohner/simpulse": "Libraries & Packages",
+    "gilbertsahumada/pib": "AI & Agents",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
