@@ -259,6 +259,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "coinpaprika/dexpaprika-sdk-blood": "Libraries & Packages",
     "kriai/drip": "Desktop & Mobile Apps",
     "wazirrohiman/bloodwings-core": "Games & Graphics",
+    "lazy9sascha/contract-as-a-code": "Tooling & DevEx",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
