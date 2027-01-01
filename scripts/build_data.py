@@ -258,6 +258,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "culpritsql/blood-mssql": "Libraries & Packages",
     "coinpaprika/dexpaprika-sdk-blood": "Libraries & Packages",
     "kriai/drip": "Desktop & Mobile Apps",
+    "wazirrohiman/bloodwings-core": "Games & Graphics",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
