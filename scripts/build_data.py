@@ -263,6 +263,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "lazy9sascha/contract-as-a-code": "Tooling & DevEx",
     "wes/bloodbank": "Tooling & DevEx",
     "hu553in/garrote": "CLI & System Tools",
+    "abaans/hemoglyph": "Games & Graphics",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
