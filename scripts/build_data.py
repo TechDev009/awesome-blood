@@ -257,6 +257,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "caionunespn/rubro": "Desktop & Mobile Apps",
     "culpritsql/blood-mssql": "Libraries & Packages",
     "coinpaprika/dexpaprika-sdk-blood": "Libraries & Packages",
+    "kriai/drip": "Desktop & Mobile Apps",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
