@@ -255,6 +255,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "codeceptjs/bloodcept": "Tooling & DevEx",
     "duketopceo/bleed-git": "CLI & System Tools",
     "caionunespn/rubro": "Desktop & Mobile Apps",
+    "culpritsql/blood-mssql": "Libraries & Packages",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
