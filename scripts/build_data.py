@@ -268,6 +268,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "abaans/liquid-blood": "Games & Graphics",
     "gernot-ohner/simpulse": "Libraries & Packages",
     "gilbertsahumada/pib": "AI & Agents",
+    "archee-studio/cadaver": "CLI & System Tools",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
