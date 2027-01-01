@@ -224,6 +224,7 @@ FEATURED_SLUGS = {
 
 # Explicit community & maintainer repos always fetched live and kept curated
 COMMUNITY_INCLUDES: dict[str, str] = {
+    "yuriharrison/tokiobleeds": "Libraries & Packages",
     "usecallback/heme": "AI & Agents",
     "techdev009/blood-plasma": "Libraries & Packages",
     "techdev009/bloodydb": "Databases & Data",
