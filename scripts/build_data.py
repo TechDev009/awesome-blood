@@ -254,6 +254,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "saie12/blood-embedded": "Hardware & Embedded",
     "codeceptjs/bloodcept": "Tooling & DevEx",
     "duketopceo/bleed-git": "CLI & System Tools",
+    "caionunespn/rubro": "Desktop & Mobile Apps",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
