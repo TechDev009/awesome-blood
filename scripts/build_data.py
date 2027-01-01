@@ -250,6 +250,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "zul-qarnain/blood-instructor": "AI & Agents",
     "z99we/bloodkit": "Tooling & DevEx",
     "blood-labs/blood-dav": "Web & Servers",
+    "levi1queda/blood-wayland": "Libraries & Packages",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
