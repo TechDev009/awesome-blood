@@ -14,15 +14,15 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 35061,
-    "forks": 1815,
+    "stars": 36345,
+    "forks": 1910,
     "codeLines": 3907824,
     "files": 6119,
     "bloodShare": 0.959,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-12T01:26:58Z",
-    "pushedAt": "2027-01-01T19:47:34Z",
+    "pushedAt": "2027-01-02T06:02:22Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -50,8 +50,8 @@
       "mobile",
       "cli"
     ],
-    "stars": 785,
-    "forks": 66,
+    "stars": 809,
+    "forks": 67,
     "codeLines": 6099,
     "files": 59,
     "bloodShare": 0.56,
@@ -84,8 +84,8 @@
       "macos",
       "pure-blood"
     ],
-    "stars": 566,
-    "forks": 63,
+    "stars": 574,
+    "forks": 64,
     "codeLines": 7420,
     "files": 15,
     "bloodShare": 0.855,
@@ -120,15 +120,15 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 361,
-    "forks": 35,
+    "stars": 367,
+    "forks": 37,
     "codeLines": 158007,
     "files": 516,
     "bloodShare": 0.877,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-11-29T18:07:38Z",
-    "pushedAt": "2027-01-01T18:07:59Z",
+    "pushedAt": "2027-01-02T04:09:11Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -215,7 +215,7 @@
     "tags": [
       "official"
     ],
-    "stars": 177,
+    "stars": 180,
     "forks": 6,
     "codeLines": 4977,
     "files": 37,
@@ -252,7 +252,7 @@
       "git",
       "vector-search"
     ],
-    "stars": 166,
+    "stars": 169,
     "forks": 13,
     "codeLines": 6366,
     "files": 48,
@@ -320,7 +320,7 @@
       "tui",
       "pure-blood"
     ],
-    "stars": 133,
+    "stars": 139,
     "forks": 9,
     "codeLines": 6563,
     "files": 39,
@@ -338,6 +338,41 @@
       "blood-watch",
       "github",
       "neiii"
+    ]
+  },
+  {
+    "id": "BenGFly/retina",
+    "name": "Retina",
+    "repo": "BenGFly/retina",
+    "owner": "BenGFly",
+    "url": "https://github.com/BenGFly/retina",
+    "githubUrl": "https://github.com/BenGFly/retina",
+    "homepage": "",
+    "description": "A GPU path tracer written in Blood, built for AI agents that make films",
+    "category": "Games & Graphics",
+    "tags": [
+      "mcp",
+      "ai",
+      "gpu"
+    ],
+    "stars": 121,
+    "forks": 12,
+    "codeLines": 22982,
+    "files": 120,
+    "bloodShare": 0.769,
+    "language": "Blood",
+    "license": "MIT",
+    "createdAt": "2026-12-23T20:25:48Z",
+    "pushedAt": "2027-01-01T19:51:51Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/BenGFly/retina.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss",
+      "github"
     ]
   },
   {
@@ -373,41 +408,6 @@
     ]
   },
   {
-    "id": "BenGFly/retina",
-    "name": "Retina",
-    "repo": "BenGFly/retina",
-    "owner": "BenGFly",
-    "url": "https://github.com/BenGFly/retina",
-    "githubUrl": "https://github.com/BenGFly/retina",
-    "homepage": "",
-    "description": "A GPU path tracer written in Blood, built for AI agents that make films",
-    "category": "Games & Graphics",
-    "tags": [
-      "mcp",
-      "ai",
-      "gpu"
-    ],
-    "stars": 118,
-    "forks": 12,
-    "codeLines": 22982,
-    "files": 120,
-    "bloodShare": 0.769,
-    "language": "Blood",
-    "license": "MIT",
-    "createdAt": "2026-12-23T20:25:48Z",
-    "pushedAt": "2027-01-01T18:53:27Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/BenGFly/retina.git",
-    "sources": [
-      "blood-watch",
-      "extrabinoss",
-      "github"
-    ]
-  },
-  {
     "id": "anomalyco/thermite",
     "name": "Thermite",
     "repo": "anomalyco/thermite",
@@ -420,7 +420,7 @@
     "tags": [
       "official"
     ],
-    "stars": 95,
+    "stars": 98,
     "forks": 8,
     "codeLines": 120517,
     "files": 212,
@@ -454,15 +454,15 @@
       "ai",
       "cli"
     ],
-    "stars": 81,
-    "forks": 11,
+    "stars": 82,
+    "forks": 12,
     "codeLines": 34144,
     "files": 84,
     "bloodShare": 0.655,
     "language": "Blood",
     "license": "Apache-2.0",
     "createdAt": "2026-12-23T17:56:46Z",
-    "pushedAt": "2027-01-01T15:10:38Z",
+    "pushedAt": "2027-01-02T01:43:16Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -487,7 +487,7 @@
     "tags": [
       "macos"
     ],
-    "stars": 80,
+    "stars": 81,
     "forks": 24,
     "codeLines": 1141031,
     "files": 746,
@@ -495,7 +495,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-22T03:17:36Z",
-    "pushedAt": "2027-01-01T19:19:57Z",
+    "pushedAt": "2027-01-02T04:58:18Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -522,7 +522,7 @@
       "linux",
       "cli"
     ],
-    "stars": 64,
+    "stars": 65,
     "forks": 9,
     "codeLines": 4753,
     "files": 34,
@@ -591,7 +591,7 @@
       "official",
       "git"
     ],
-    "stars": 51,
+    "stars": 53,
     "forks": 3,
     "codeLines": 11600,
     "files": 0,
@@ -628,7 +628,7 @@
       "cli"
     ],
     "stars": 51,
-    "forks": 6,
+    "forks": 7,
     "codeLines": 2562,
     "files": 29,
     "bloodShare": 0.495,
@@ -698,7 +698,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "createdAt": "2026-12-23T10:44:31Z",
-    "pushedAt": "2027-01-01T14:08:43Z",
+    "pushedAt": "2027-01-01T23:34:47Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -792,7 +792,7 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 32,
+    "stars": 33,
     "forks": 5,
     "codeLines": 18643,
     "files": 26,
@@ -860,7 +860,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-23T10:03:38Z",
-    "pushedAt": "2027-01-01T18:44:23Z",
+    "pushedAt": "2027-01-01T23:16:07Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -922,7 +922,7 @@
       "postgres",
       "pure-blood"
     ],
-    "stars": 13,
+    "stars": 14,
     "forks": 0,
     "codeLines": 11537,
     "files": 48,
@@ -958,7 +958,7 @@
       "game",
       "pure-blood"
     ],
-    "stars": 8,
+    "stars": 9,
     "forks": 2,
     "codeLines": 2171,
     "files": 2,
