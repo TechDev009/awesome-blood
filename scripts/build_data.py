@@ -230,6 +230,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "techdev009/fast-code-graph": "AI & Agents",
     "techdev009/awesome-blood": "Learning & Awesome Lists",
     "ogentoai/bloodseo": "Web & Servers",
+    "0motionguy/coldblood": "Web & Servers",
     # Community submissions (#1-#9)
     "qromadigital/sculptis": "Games & Graphics",
     "yuseferi/blood-contrib": "Libraries & Packages",
